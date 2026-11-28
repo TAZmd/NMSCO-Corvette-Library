@@ -6882,14 +6882,14 @@
   {
     "id": "dump-truck-yy8-7xf6x",
     "name": "Dump Truck YY8",
-    "sha256": "58bd8101054fe3c7f507f4e8696b1689487d31388aa54c0cc78fb49ede3fa1a5",
+    "sha256": "0a335533d29b955758df47d09964bf7123f61c8c96c90c282ce207f69d84a7a7",
     "submitter": "Mal",
     "description": "Micro Cockpit, may be a little buggy but usually just drops you on the table. tractor beams work and drop items into truck bed. venting works too. its big, its chunky, its a giant flying truck. hope you get a kick out of it.",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 382,
-    "score": 7,
+    "objectCount": 441,
+    "score": 7.2,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -6916,6 +6916,10 @@
         "value": 1
       },
       {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
         "label": "Weapon Rack",
         "value": 1
       },
@@ -6934,7 +6938,11 @@
     ],
     "downloads": 21,
     "approvedAt": "2026-10-11T19:27:15.075Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-11-28T18:57:29.655Z",
+    "updateNote": "updated, same basic design just polished some stuff and re-aligned some stuff that was buggy. cockpit should be a little more friendly now. more cosmetics. i hope you like it"
   },
   {
     "id": "omen-of-the-dragon-66gsv",
