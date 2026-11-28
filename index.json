@@ -11814,5 +11814,65 @@
     "downloads": 4,
     "approvedAt": "2026-11-28T15:16:42.391Z",
     "utilVersion": 9
+  },
+  {
+    "id": "gravitational-anomaly-xiv-gl5xu",
+    "name": "Gravitational Anomaly XIV",
+    "sha256": "e6e67653406bfb415f36ba258deeed7a2d749ba24327e2ae79d61cd4a35bf536",
+    "submitter": "Malaeus",
+    "description": "tiny fighter-style corvette with as many features as i could cram. single shot central hallway (no hab) with multitool cabinets, storage, farms, portal, scanner etc etc etc. hope you like it :)",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 290,
+    "score": 7.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "1 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Plant Tray",
+        "value": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-11-28T19:00:20.178Z",
+    "utilVersion": 9
   }
 ]
