@@ -1,0 +1,75 @@
+{
+  "name": "The Fury Of Halcedama",
+  "id": "the-fury-of-halcedama-1qd6n",
+  "submitter": "Reaper",
+  "description": "Mk.3",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 326,
+  "score": 6.4,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 0.5
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Utopia Build Station",
+      "value": 1
+    },
+    {
+      "label": "Gas Harvester",
+      "value": 1
+    },
+    {
+      "label": "Oxygen Harvester",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "c4578daee2551754412e884182b24e9e7210a5459fc27116a0db9a07b85fb751",
+  "downloads": 0,
+  "approvedAt": "2026-11-29T08:18:16.961Z"
+}
