@@ -77,7 +77,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "8e40d9cb6db9265f7b9739b03f567cf2f076226da8133f7f5a605f9faddca7c9",
+  "sha256": "4f26fdc67814cfaccf3daa5269c621c6ebdbb41ae4bdb9ab2085beaf3f3b8c7a",
   "downloads": 0,
-  "approvedAt": "2026-11-29T02:58:52.108Z"
+  "approvedAt": "2026-11-29T02:58:52.108Z",
+  "version": 2,
+  "updatedAt": "2026-12-01T06:53:23.391Z",
+  "updateNote": "Corrected Salvage Hangar walls, removed Holo door to salvage room. Nutrient processor and bed save point added."
 }
