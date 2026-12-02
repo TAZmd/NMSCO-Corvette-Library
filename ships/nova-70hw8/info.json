@@ -77,10 +77,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "4f26fdc67814cfaccf3daa5269c621c6ebdbb41ae4bdb9ab2085beaf3f3b8c7a",
+  "sha256": "a75cf20d71268428ccacd1f23b0ab449bbd7036a64e038979158e0119e009b92",
   "downloads": 0,
   "approvedAt": "2026-11-29T02:58:52.108Z",
-  "version": 2,
-  "updatedAt": "2026-12-01T06:53:23.391Z",
-  "updateNote": "Corrected Salvage Hangar walls, removed Holo door to salvage room. Nutrient processor and bed save point added."
+  "version": 3,
+  "updatedAt": "2026-12-02T05:15:48.250Z",
+  "updateNote": "Updated upstairs cockpit chairs missing joysticks. These are seats only not for flying"
 }
