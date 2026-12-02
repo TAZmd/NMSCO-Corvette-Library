@@ -11553,15 +11553,15 @@
   },
   {
     "id": "sunbreaker-9zpsb",
-    "name": "Sunbreaker",
-    "sha256": "e9fca88945c8c571d5b4a9f8f15e09bc36c8e2cd9dc41513153dddecfba990f5",
+    "name": "Sunbreaker V2",
+    "sha256": "33d29aa0f3fbf0309ac763c475c4edc369d1da6087de32f86686855066b68acc",
     "submitter": "Edgerunner",
-    "description": "Stand behind storage bases behing the chair to enter cockpit",
+    "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 1285,
-    "score": 8.7,
+    "objectCount": 1286,
+    "score": 8.6,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -11627,10 +11627,6 @@
         "value": 1
       },
       {
-        "label": "Stellar Extractor Room",
-        "value": 1
-      },
-      {
         "label": "Autonomous Mining Unit",
         "value": 1
       },
@@ -11649,7 +11645,11 @@
     ],
     "downloads": 10,
     "approvedAt": "2026-11-28T12:34:06.151Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-02T10:35:02.013Z",
+    "updateNote": "Removed stellar extractor | replaced cockpit chair with objects for smooth entry from all angles | All Amenities"
   },
   {
     "id": "ss-quasar-99d8h",
