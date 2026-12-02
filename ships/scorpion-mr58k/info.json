@@ -1,0 +1,35 @@
+{
+  "name": "Scorpion",
+  "id": "scorpion-mr58k",
+  "submitter": "Bowser",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 148,
+  "score": 2.3,
+  "utilities": [
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "1 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "432c9ecd5c277297d922c3dd9d3416ad6a2ff86e73121b780ae3d0c30bbfc40b",
+  "downloads": 0,
+  "approvedAt": "2026-12-02T20:38:33.721Z"
+}
