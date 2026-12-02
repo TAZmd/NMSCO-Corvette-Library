@@ -11802,7 +11802,7 @@
   {
     "id": "nova-70hw8",
     "name": "NOVA",
-    "sha256": "4f26fdc67814cfaccf3daa5269c621c6ebdbb41ae4bdb9ab2085beaf3f3b8c7a",
+    "sha256": "a75cf20d71268428ccacd1f23b0ab449bbd7036a64e038979158e0119e009b92",
     "submitter": "Edgerunner",
     "description": "Operate Hatch and Beam buttons are underneath the floor of the starship outfitting prefab",
     "patreonUrl": "",
@@ -11882,10 +11882,10 @@
     "downloads": 10,
     "approvedAt": "2026-11-29T02:58:52.108Z",
     "utilVersion": 9,
-    "version": 2,
+    "version": 3,
     "vFix": true,
-    "updatedAt": "2026-12-01T06:53:23.391Z",
-    "updateNote": "Corrected Salvage Hangar walls, removed Holo door to salvage room. Nutrient processor and bed save point added."
+    "updatedAt": "2026-12-02T05:15:48.250Z",
+    "updateNote": "Updated upstairs cockpit chairs missing joysticks. These are seats only not for flying"
   },
   {
     "id": "the-fury-of-halcedama-1qd6n",
