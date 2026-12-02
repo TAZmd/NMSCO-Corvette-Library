@@ -11962,5 +11962,41 @@
     "downloads": 13,
     "approvedAt": "2026-11-29T08:18:16.961Z",
     "utilVersion": 9
+  },
+  {
+    "id": "scorpion-mr58k",
+    "name": "Scorpion",
+    "sha256": "432c9ecd5c277297d922c3dd9d3416ad6a2ff86e73121b780ae3d0c30bbfc40b",
+    "submitter": "Bowser",
+    "description": "",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 1,
+    "objectCount": 148,
+    "score": 2.3,
+    "utilities": [
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "1 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-02T20:38:33.721Z",
+    "utilVersion": 9
   }
 ]
