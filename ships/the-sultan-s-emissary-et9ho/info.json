@@ -5,7 +5,7 @@
   "description": "Royal Space Galleon, 5 decks (3 hull decks, 2 upper decks) with Legion habs throughout....all 12 plants in planters, medical wing, residential wing, 3 wide cockpit on portside...nav lights installed...Entrances to hull marked by yellow lights.",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 445,
+  "objectCount": 448,
   "score": 5.9,
   "utilities": [
     {
@@ -53,7 +53,10 @@
     }
   ],
   "imageCount": 2,
-  "sha256": "8475bc644584e7b98043b137d9a8b80cc3fa84d7f4920ab9e368df4ef814786a",
+  "sha256": "cb743b8acb151049b8e2f9764c27224e9931147ed3b3994519bb836e91658665",
   "downloads": 0,
-  "approvedAt": "2026-11-25T06:08:06.711Z"
+  "approvedAt": "2026-11-25T06:08:06.711Z",
+  "version": 2,
+  "updatedAt": "2026-12-05T02:04:56.925Z",
+  "updateNote": "Added a Mini Radar Dish, Changed a Decal"
 }
