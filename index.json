@@ -11070,13 +11070,13 @@
   {
     "id": "the-sultan-s-emissary-et9ho",
     "name": "The Sultan's Emissary",
-    "sha256": "ee5bdf349c15bde08b69fff9af13bbe2cb01354af4154c276f8ea39a39303888",
+    "sha256": "3894ab8488adf935151843915ffea481f7d745ee77e77363083a87f85915312c",
     "submitter": "Oudi (Oudster)",
     "description": "Royal Space Galleon, 5 decks (3 hull decks, 2 upper decks) with Legion habs throughout....all 12 plants in planters, medical wing, residential wing, 3 wide cockpit on portside...nav lights installed...Entrances to hull marked by yellow lights.",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 2,
-    "objectCount": 455,
+    "objectCount": 456,
     "score": 7.8,
     "utilities": [
       {
@@ -11138,10 +11138,10 @@
     "downloads": 17,
     "approvedAt": "2026-11-25T06:08:06.711Z",
     "utilVersion": 9,
-    "version": 3,
+    "version": 4,
     "vFix": true,
-    "updatedAt": "2026-12-05T04:33:17.360Z",
-    "updateNote": "Added a Planetary Scanner, Autophage Terminal, Weapons Terminal (like the one in the spacestation), Exocraft Materialiser, and another Gun Rack"
+    "updatedAt": "2026-12-05T04:36:36.797Z",
+    "updateNote": "Forgot to add Carpeting in the room"
   },
   {
     "id": "starcrash-zqvz0",
