@@ -12002,14 +12002,14 @@
   {
     "id": "black-sabbath-v-2-kp9dj",
     "name": "Black Sabbath V.2",
-    "sha256": "3d55be78c31002007f68cf7222b0ae7254732b087246baec7d80a9c51bf5c140",
+    "sha256": "2d7349c83d1ae0a2caaa6408b4b5f5510e7417c47b0486fc771d56689b27a98a",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 2507,
-    "score": 9.2,
+    "objectCount": 2513,
+    "score": 9.4,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -12103,6 +12103,14 @@
         "value": 1
       },
       {
+        "label": "Livestock Unit",
+        "value": 1
+      },
+      {
+        "label": "Automated Feeder",
+        "value": 1
+      },
+      {
         "label": "Plant Tray",
         "value": 1
       },
@@ -12113,7 +12121,11 @@
     ],
     "downloads": 6,
     "approvedAt": "2026-12-04T07:24:08.534Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-05T02:04:44.337Z",
+    "updateNote": "Added livestock and Animal feeder"
   },
   {
     "id": "raptor-x5-azs86",
