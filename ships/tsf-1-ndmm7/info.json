@@ -5,7 +5,7 @@
   "description": "Jump on the back to enter the cockpit.",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 117,
+  "objectCount": 121,
   "score": 3.2,
   "utilities": [
     {
@@ -21,10 +21,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "a6606e58373f08e8dfc2c73d6415eb37ef1cdd1acbd1e7ff783b52ca9c9dd2a3",
+  "sha256": "0c0d69422de91291c2e16a5e1b528c5af74feecaf7023b272889323b1b24f7a7",
   "downloads": 0,
   "approvedAt": "2026-11-04T01:25:17.080Z",
-  "version": 2,
-  "updatedAt": "2026-11-05T05:51:56.935Z",
-  "updateNote": "Added scanner room, extra motor to extend the ship and changed some of the body"
+  "version": 3,
+  "updatedAt": "2026-12-05T00:12:31.912Z",
+  "updateNote": "Updated Images and front end of the ship"
 }
