@@ -12114,5 +12114,93 @@
     "downloads": 4,
     "approvedAt": "2026-12-04T07:24:08.534Z",
     "utilVersion": 9
+  },
+  {
+    "id": "raptor-x5-azs86",
+    "name": "Raptor X5",
+    "sha256": "98a22eef76b5c5a4ebd11341062c062bddd08b9cb551cf8d754e5f9db8e6872a",
+    "submitter": "KingSquatch90",
+    "description": "Enjoy the Next Ship in my lineup of Downloadable Corvette's. Dont foret to drop a Follow over on My TikTok @The Sasquatch Army.. We go live Monday thru Saturday. please enjoy and have fun with the Raptor X5. From The Sasquatch Army to You",
+    "patreonUrl": "",
+    "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy?is_from_webapp=1&sender_device=pc",
+    "imageCount": 3,
+    "objectCount": 193,
+    "score": 6.9,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
+        "value": 1
+      },
+      {
+        "label": "Exosuit Research Station",
+        "value": 1
+      },
+      {
+        "label": "Multi-Tool Research Station",
+        "value": 1
+      },
+      {
+        "label": "Utopia Build Station",
+        "value": 1
+      },
+      {
+        "label": "Stellar Extractor Room",
+        "value": 1
+      },
+      {
+        "label": "Autonomous Mining Unit",
+        "value": 1
+      },
+      {
+        "label": "Appearance Modifier",
+        "value": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-05T00:51:40.066Z",
+    "utilVersion": 9
   }
 ]
