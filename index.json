@@ -12634,5 +12634,33 @@
     "downloads": 1,
     "approvedAt": "2026-12-06T03:08:05.038Z",
     "utilVersion": 9
+  },
+  {
+    "id": "kihar-sapphire-5e65c",
+    "name": "Kihar Sapphire",
+    "sha256": "549ab44062370b0d4cbcc1147c521847a4a9e9b76fd203a4540ac99d5c47f735",
+    "submitter": "iakow9000",
+    "description": "Вдохновлён «Милано»: классическая компоновка жилых модулей, наклонные секции. Внутренняя оснастка минимальна — доработайте под себя. Inspired by the Milano: classic living-module layout, angled sections. Interior kept minimal — make it yours.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 195,
+    "score": 3.2,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-06T09:53:21.939Z",
+    "utilVersion": 9
   }
 ]
