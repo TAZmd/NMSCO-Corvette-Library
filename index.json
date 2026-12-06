@@ -12522,5 +12522,61 @@
     "downloads": 0,
     "approvedAt": "2026-12-06T03:07:41.291Z",
     "utilVersion": 9
+  },
+  {
+    "id": "nms-discrepant-aanbd",
+    "name": "NMS Discrepant",
+    "sha256": "4dbaf42ab0966c175d70a3775bc57a37750ebad1b93ea7218c95c4c54fc25a36",
+    "submitter": "nonehitwonder",
+    "description": "Rapid-Deployment Combat and Support Vessel | Teleporter | Trade Terminal | Tractor Beam | Scanner | Stellar Extractor | Antimatter Reactor | Crew | Upgraded Tactical Station",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 1,
+    "objectCount": 410,
+    "score": 7,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "5 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Stellar Extractor Room",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-06T03:07:56.800Z",
+    "utilVersion": 9
   }
 ]
