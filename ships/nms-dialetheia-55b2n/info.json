@@ -1,0 +1,63 @@
+{
+  "name": "NMS Dialetheia",
+  "id": "nms-dialetheia-55b2n",
+  "submitter": "nonehitwonder",
+  "description": "Compact Deep-Space Explorer | Teleporter | Trade Terminal | Tractor Beam | Scanner | Stellar Extractor | Antimatter Reactor | Crew",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 434,
+  "score": 7.2,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "6 Storage containers"
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Stellar Extractor Room",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Plant Tray",
+      "value": 1
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "6d6f1c41bc0cc671f2b0657a941a9ace7917d48a2a0f92e9ac08999de21e67eb",
+  "downloads": 0,
+  "approvedAt": "2026-12-06T03:07:41.291Z"
+}
