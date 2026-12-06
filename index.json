@@ -12386,5 +12386,77 @@
     "downloads": 0,
     "approvedAt": "2026-12-05T14:40:16.943Z",
     "utilVersion": 9
+  },
+  {
+    "id": "nms-incongruity-4kauc",
+    "name": "NMS Incongruity",
+    "sha256": "882394fbf60cde8926d23541361ddcf9370eafe7967a018c62700dc55f760846",
+    "submitter": "nonehitwonder",
+    "description": "Support and Operations Vessel | Teleporter | Trade Terminal | Tractor Beam | Scanner | Stellar Extractor | Antimatter Reactor | Crew and Bartender | Ready Room",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 1,
+    "objectCount": 798,
+    "score": 7.6,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "3 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Stellar Extractor Room",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      },
+      {
+        "label": "Plant Tray",
+        "value": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-06T03:03:20.338Z",
+    "utilVersion": 9
   }
 ]
