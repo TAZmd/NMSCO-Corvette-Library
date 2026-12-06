@@ -1,0 +1,55 @@
+{
+  "name": "NMS Dancing Doctor",
+  "id": "nms-dancing-doctor-3t0h9",
+  "submitter": "nonehitwonder",
+  "description": "Mobile Hospital/Lab | Teleporter | Trade Terminal | Scanner | Stellar Extractor | Antimatter Reactor | Crew",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 485,
+  "score": 7,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "4 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Stellar Extractor Room",
+      "value": 1
+    },
+    {
+      "label": "Plant Tray",
+      "value": 1
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "6cb39eb62a141fb81c3df4e97cf146009572053179d95eb425c675b2ad4daa68",
+  "downloads": 0,
+  "approvedAt": "2026-12-06T03:08:05.038Z"
+}
