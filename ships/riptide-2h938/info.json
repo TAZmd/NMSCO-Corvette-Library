@@ -1,0 +1,39 @@
+{
+  "name": "Riptide",
+  "id": "riptide-2h938",
+  "submitter": "Phantomdark30",
+  "description": "look at the rearview mirror to enter cockpit",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 298,
+  "score": 5.1,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Signal Booster",
+      "value": 1
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "c1b3cabcad50686bb302cd3b645eb99a6eb045b2164f2310ed36b6ed949966de",
+  "downloads": 0,
+  "approvedAt": "2026-12-08T02:16:13.286Z"
+}
