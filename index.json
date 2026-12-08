@@ -12226,13 +12226,13 @@
   {
     "id": "nexora-aw7o6",
     "name": "Nexora",
-    "sha256": "40f025d194e13fa1623ecb697a4e98233c31a0527b2cac4f41e0c647ddcaa1ba",
+    "sha256": "3ec15bea576e6b92247e94a3bb1da5da719226d97a27b1aabe8189814fc90921",
     "submitter": "TAZmd",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 221,
+    "objectCount": 236,
     "score": 8.5,
     "utilities": [
       {
@@ -12309,7 +12309,11 @@
     ],
     "downloads": 7,
     "approvedAt": "2026-12-05T01:42:48.410Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-08T07:13:07.989Z",
+    "updateNote": "Fixed power for feeder and livestock added numbers to storage"
   },
   {
     "id": "fantom-nabf2",
