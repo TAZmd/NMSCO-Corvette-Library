@@ -5,8 +5,8 @@
   "description": "Redid this for a friend and wanted to share it...New habs was added for abit more room and tractor beams were added as well",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 2247,
-  "score": 9.5,
+  "objectCount": 2246,
+  "score": 9.3,
   "utilities": [
     {
       "label": "Base Teleport Module",
@@ -80,19 +80,11 @@
       "value": 1
     },
     {
-      "label": "Stellar Extractor Room",
-      "value": 1
-    },
-    {
       "label": "Autonomous Mining Unit",
       "value": 1
     },
     {
       "label": "Gas Harvester",
-      "value": 1
-    },
-    {
-      "label": "Oxygen Harvester",
       "value": 1
     },
     {
@@ -121,10 +113,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "8ca5b2727a399590bdee0d846596408d51e2e77627deee2183bd16fcb2dc4835",
+  "sha256": "5deef3885fada500c0c755876eb33ebfa18eb3686fbc4ada2a4f59d7d70ed3e8",
   "downloads": 0,
   "approvedAt": "2026-11-09T07:48:59.549Z",
-  "version": 3,
-  "updatedAt": "2026-11-10T06:07:56.595Z",
-  "updateNote": "stellar extractor wasnt added"
+  "version": 4,
+  "updatedAt": "2026-12-08T06:55:43.655Z",
+  "updateNote": "Fixed Teleporter postition"
 }
