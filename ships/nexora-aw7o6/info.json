@@ -5,7 +5,7 @@
   "description": "",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 221,
+  "objectCount": 236,
   "score": 8.5,
   "utilities": [
     {
@@ -81,7 +81,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "40f025d194e13fa1623ecb697a4e98233c31a0527b2cac4f41e0c647ddcaa1ba",
+  "sha256": "3ec15bea576e6b92247e94a3bb1da5da719226d97a27b1aabe8189814fc90921",
   "downloads": 0,
-  "approvedAt": "2026-12-05T01:42:48.410Z"
+  "approvedAt": "2026-12-05T01:42:48.410Z",
+  "version": 2,
+  "updatedAt": "2026-12-08T07:13:07.989Z",
+  "updateNote": "Fixed power for feeder and livestock added numbers to storage"
 }
