@@ -12926,5 +12926,57 @@
     "downloads": 2,
     "approvedAt": "2026-12-08T02:16:24.356Z",
     "utilVersion": 9
+  },
+  {
+    "id": "hcf05-cobalt-kyh94",
+    "name": "HCF05 Cobalt",
+    "sha256": "2375c9da58037832f9b4bb7df92ef8043c65dcdaa392e7f6e976f374ce4d3ab1",
+    "submitter": "Malaeus",
+    "description": "cockpit is upstairs. no habs. deck on the side. salvage goes in the tube. mostly for show but works great too!",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 569,
+    "score": 5.4,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "1 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Stellar Extractor Room",
+        "value": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-09T02:55:40.336Z",
+    "utilVersion": 9
   }
 ]
