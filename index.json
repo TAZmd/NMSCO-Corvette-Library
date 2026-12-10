@@ -13197,5 +13197,81 @@
     "vFix": true,
     "updatedAt": "2026-12-10T18:04:09.270Z",
     "updateNote": "Added parts and correction on items"
+  },
+  {
+    "id": "the-shinigami-69325",
+    "name": "The Shinigami",
+    "sha256": "246cd43d454fb7b687e55ad6da11f53c0cdc06d910324e74033a9a8e11403ea2",
+    "submitter": "Reaper",
+    "description": "Mk2.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 325,
+    "score": 6.4,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Exosuit Research Station",
+        "value": 1
+      },
+      {
+        "label": "Multi-Tool Research Station",
+        "value": 1
+      },
+      {
+        "label": "Utopia Build Station",
+        "value": 1
+      },
+      {
+        "label": "Gas Harvester",
+        "value": 1
+      },
+      {
+        "label": "Oxygen Harvester",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-10T19:17:34.645Z",
+    "utilVersion": 9
   }
 ]
