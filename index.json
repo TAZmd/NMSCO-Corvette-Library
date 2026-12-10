@@ -13150,15 +13150,19 @@
   {
     "id": "hawking-christmas-sleigh-ku11q",
     "name": "Hawking Christmas Sleigh",
-    "sha256": "17f1700fb56ffee8ec06a5f4cff0baf979083562fa14742b427636629a1a1f95",
+    "sha256": "d445f96f3ffd29a7d10ae9a4da75ac0c9721d45911e2512f8d1dbd79a8e796bc",
     "submitter": "MiLf&CoOkIeS",
     "description": "Jump on the seat behind the Hawking to enter the Sleigh cocpit.",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 357,
-    "score": 1.8,
+    "objectCount": 377,
+    "score": 3.6,
     "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
       {
         "label": "Scanner Room",
         "value": 1
@@ -13167,12 +13171,31 @@
         "label": "10 Storage containers"
       },
       {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
         "label": "Nutrition Unit",
         "value": 0.5
+      },
+      {
+        "label": "Plant Tray",
+        "value": 1
       }
     ],
     "downloads": 0,
     "approvedAt": "2026-12-10T17:42:43.627Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Added parts and correction on items",
+        "at": "2026-12-10T18:04:09.270Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-10T18:04:09.270Z",
+    "updateNote": "Added parts and correction on items"
   }
 ]
