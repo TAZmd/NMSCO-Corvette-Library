@@ -1,0 +1,27 @@
+{
+  "name": "Hawking Christmas Sleigh",
+  "id": "hawking-christmas-sleigh-ku11q",
+  "submitter": "MiLf&CoOkIeS",
+  "description": "Jump on the seat behind the Hawking to enter the Sleigh cocpit.",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 357,
+  "score": 1.8,
+  "utilities": [
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 0.5
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "17f1700fb56ffee8ec06a5f4cff0baf979083562fa14742b427636629a1a1f95",
+  "downloads": 0,
+  "approvedAt": "2026-12-10T17:42:43.627Z"
+}
