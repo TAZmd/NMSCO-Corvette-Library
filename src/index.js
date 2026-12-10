@@ -3545,6 +3545,12 @@ async function promoteUpdate(slug, stagedInfo, shipBytes, images, env) {
     if (stagedInfo.meta.patreonUrl !== undefined) entry.patreonUrl = stagedInfo.meta.patreonUrl;
   }
   if (!noFile) {
+    const hist = Array.isArray(entry.updateHistory) ? entry.updateHistory.slice() : [];
+    if (!hist.length && entry.version && entry.updateNote) {
+      hist.push({ v: shipShownVersion(entry), note: entry.updateNote, at: entry.updatedAt || "" });
+    }
+    hist.push({ v: version, note, at: nowIso });
+    entry.updateHistory = hist.slice(-30);
     entry.sha256 = shipHash;
     entry.objectCount = stagedInfo.objectCount;
     entry.score = stagedInfo.score;
@@ -4558,7 +4564,7 @@ async function handleMyShips(request, env) {
       });
       rejected.sort((a, b) => (a.at < b.at ? 1 : -1));
     }
-    return json({ ok: true, ids, waiting, rejected });
+    return json({ ok: true, ids, waiting, rejected, unlimited: isSuperAdminId(env, gate.discordId) });
   } catch (err) {
     console.error("handleMyShips failed: " + (err && err.message ? err.message : String(err)));
     return json({ ok: false, error: "Server error." }, 500);
