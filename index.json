@@ -3621,7 +3621,19 @@
     ],
     "downloads": 35,
     "approvedAt": "2026-10-04T20:44:38.590Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "red-sabbath-ojua7",
@@ -3721,7 +3733,19 @@
     ],
     "downloads": 42,
     "approvedAt": "2026-10-04T20:55:13.104Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "black-sabbath-14hpr",
@@ -3825,7 +3849,19 @@
     ],
     "downloads": 62,
     "approvedAt": "2026-10-04T21:16:12.789Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "fighter-aa8vz",
@@ -3853,7 +3889,24 @@
     ],
     "downloads": 30,
     "approvedAt": "2026-10-04T22:21:22.633Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 8
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 7
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "vanguard-xlkq6",
@@ -3878,7 +3931,34 @@
     ],
     "downloads": 22,
     "approvedAt": "2026-10-04T23:59:25.921Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "silent-phantom-xe7iv",
@@ -3934,7 +4014,14 @@
     ],
     "downloads": 27,
     "approvedAt": "2026-10-05T00:54:13.250Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "the-segway-2yce7",
@@ -3950,7 +4037,14 @@
     "utilities": [],
     "downloads": 7,
     "approvedAt": "2026-10-05T01:32:11.004Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-turdis-gwjfk",
@@ -3970,7 +4064,14 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-11-06T02:06:36.213Z",
-    "updateNote": "Last update broke the cockpit so I had to add a secondon one."
+    "updateNote": "Last update broke the cockpit so I had to add a secondon one.",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "devils-blade-ggcr5",
@@ -4070,7 +4171,19 @@
     ],
     "downloads": 38,
     "approvedAt": "2026-10-05T01:56:25.366Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "red-phantom-5qqkd",
@@ -4122,7 +4235,19 @@
     ],
     "downloads": 54,
     "approvedAt": "2026-10-05T02:03:37.747Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "meridian-qutwz",
