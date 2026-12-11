@@ -418,7 +418,14 @@
     ],
     "downloads": 28,
     "approvedAt": "2026-10-01T06:31:57.699Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "starliner-rv-k3rf0",
@@ -484,7 +491,14 @@
     ],
     "downloads": 14,
     "approvedAt": "2026-10-01T10:10:34.400Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "hexagonia-auux7",
@@ -542,7 +556,24 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-11-19T20:45:22.985Z",
-    "updateNote": "Fixed Teleporter"
+    "updateNote": "Fixed Teleporter",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "aeronix-0n1h5",
@@ -584,7 +615,14 @@
     ],
     "downloads": 36,
     "approvedAt": "2026-10-01T10:29:09.643Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "night-forge-off1x",
@@ -646,7 +684,14 @@
     ],
     "downloads": 9,
     "approvedAt": "2026-10-01T11:14:09.399Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "aero-flash-yzll3",
@@ -660,7 +705,8 @@
     "utilities": [],
     "downloads": 11,
     "approvedAt": "2026-10-01T11:14:30.907Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": []
   },
   {
     "id": "night-forge-v2-h6xtc",
@@ -722,7 +768,19 @@
     ],
     "downloads": 16,
     "approvedAt": "2026-10-01T11:15:14.697Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "cargo-hauler-02-w0zz7",
@@ -836,7 +894,14 @@
     ],
     "downloads": 32,
     "approvedAt": "2026-10-01T11:25:31.873Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "storm-carrier-775bc",
@@ -946,7 +1011,19 @@
     ],
     "downloads": 50,
     "approvedAt": "2026-10-01T11:41:48.249Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "zainap-kf06l",
@@ -992,7 +1069,19 @@
     ],
     "downloads": 15,
     "approvedAt": "2026-10-01T11:48:06.102Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "obsidian-crown-v2-4lte3",
