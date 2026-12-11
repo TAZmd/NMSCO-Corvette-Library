@@ -1923,7 +1923,19 @@
     ],
     "downloads": 53,
     "approvedAt": "2026-10-03T11:57:32.888Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "bubble-ship-37thj",
@@ -1979,7 +1991,14 @@
     ],
     "downloads": 44,
     "approvedAt": "2026-10-03T11:57:44.296Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "chimera-variant-x-52xfw",
@@ -2079,7 +2098,14 @@
     ],
     "downloads": 17,
     "approvedAt": "2026-10-03T11:57:56.262Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "hammerhead-gunship-t1hi1",
@@ -2163,7 +2189,19 @@
     ],
     "downloads": 31,
     "approvedAt": "2026-10-03T11:58:05.634Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "heavy-dropship-vto4p",
@@ -2267,7 +2305,14 @@
     ],
     "downloads": 42,
     "approvedAt": "2026-10-03T11:58:19.431Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "hunter-killer-6jm9t",
@@ -2323,7 +2368,14 @@
     ],
     "downloads": 80,
     "approvedAt": "2026-10-03T11:58:28.479Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "patrol-gunship-m4vdg",
@@ -2379,7 +2431,14 @@
     ],
     "downloads": 140,
     "approvedAt": "2026-10-03T11:58:46.325Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "titan-scarab-withtractorbeam-json-object-f7fo1",
@@ -2471,7 +2530,14 @@
     ],
     "downloads": 69,
     "approvedAt": "2026-10-03T12:03:26.040Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "gryphon-salvager-967r4",
@@ -2575,7 +2641,14 @@
     ],
     "downloads": 157,
     "approvedAt": "2026-10-03T12:15:32.230Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "manticore-explorer-wl4to",
@@ -2639,7 +2712,14 @@
     ],
     "downloads": 29,
     "approvedAt": "2026-10-03T12:15:41.299Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "razor-crest-remastered-rhqa1",
