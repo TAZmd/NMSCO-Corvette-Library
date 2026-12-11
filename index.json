@@ -15120,7 +15120,14 @@
     ],
     "downloads": 4,
     "approvedAt": "2026-12-10T05:50:36.558Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "hawking-christmas-sleigh-ku11q",
@@ -15188,7 +15195,14 @@
     "version": 3,
     "vFix": true,
     "updatedAt": "2026-12-11T04:41:06.756Z",
-    "updateNote": "Added more tech and more corrections"
+    "updateNote": "Added more tech and more corrections",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "the-shinigami-69325",
@@ -15264,7 +15278,29 @@
     ],
     "downloads": 2,
     "approvedAt": "2026-12-10T19:17:34.645Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 5
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-living-corvette-d12iv",
@@ -15372,7 +15408,19 @@
     ],
     "downloads": 1,
     "approvedAt": "2026-12-10T23:21:40.571Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "pixelwave-cmkh3",
@@ -15464,7 +15512,19 @@
     ],
     "downloads": 1,
     "approvedAt": "2026-12-10T23:58:57.215Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "planetary-cruiser-xiv-3a8kk",
@@ -15516,7 +15576,19 @@
     ],
     "downloads": 0,
     "approvedAt": "2026-12-11T03:58:17.059Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "goodness-sake-dxckf",
@@ -15549,6 +15621,18 @@
     ],
     "downloads": 0,
     "approvedAt": "2026-12-11T12:32:42.481Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 18
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 18
+      }
+    ]
   }
 ]
