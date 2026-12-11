@@ -6978,7 +6978,14 @@
     ],
     "downloads": 47,
     "approvedAt": "2026-10-10T20:45:48.193Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "atlas-predator-92feo",
@@ -7042,7 +7049,19 @@
     ],
     "downloads": 48,
     "approvedAt": "2026-10-10T20:45:52.268Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "kia-galaxy-v-2-q0n52",
@@ -7102,7 +7121,19 @@
     ],
     "downloads": 36,
     "approvedAt": "2026-10-10T20:45:55.591Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "banu-merchant-2-0-1bkod",
@@ -7242,7 +7273,19 @@
     "version": 3,
     "updatedAt": "2026-10-12T20:19:20.905Z",
     "updateNote": "fixed character collosion in tractor beam rooms. recolor :)",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "fenrir-orv46",
@@ -7330,7 +7373,19 @@
     ],
     "downloads": 78,
     "approvedAt": "2026-10-10T23:48:57.588Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "boraes-1fuub",
@@ -7430,7 +7485,19 @@
     ],
     "downloads": 50,
     "approvedAt": "2026-10-11T03:11:43.510Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "phantom-pod-ship-awmew",
@@ -7534,7 +7601,14 @@
     ],
     "downloads": 38,
     "approvedAt": "2026-10-11T03:21:19.209Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "heavens-blade-b19ga",
@@ -7626,7 +7700,19 @@
     ],
     "downloads": 90,
     "approvedAt": "2026-10-11T03:25:09.273Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "millennium-falcon-50h3a",
@@ -7718,7 +7804,14 @@
     ],
     "downloads": 66,
     "approvedAt": "2026-10-11T06:19:10.813Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "dump-truck-yy8-7xf6x",
@@ -7783,7 +7876,8 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-11-28T18:57:29.655Z",
-    "updateNote": "updated, same basic design just polished some stuff and re-aligned some stuff that was buggy. cockpit should be a little more friendly now. more cosmetics. i hope you like it"
+    "updateNote": "updated, same basic design just polished some stuff and re-aligned some stuff that was buggy. cockpit should be a little more friendly now. more cosmetics. i hope you like it",
+    "turrets": []
   },
   {
     "id": "omen-of-the-dragon-66gsv",
