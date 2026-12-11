@@ -11966,7 +11966,19 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-11-25T15:36:52.098Z",
-    "updateNote": "Added landing gear and the ship's name was added on the back of the ship shown in the pic"
+    "updateNote": "Added landing gear and the ship's name was added on the back of the ship shown in the pic",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "lil-betty-ujaza",
@@ -12086,7 +12098,24 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-11-21T20:58:46.593Z",
-    "updateNote": "added appearance modifier, removed duplicate storage"
+    "updateNote": "added appearance modifier, removed duplicate storage",
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "u-s-s-constitution-dcxau",
@@ -12126,7 +12155,14 @@
     ],
     "downloads": 24,
     "approvedAt": "2026-11-21T22:28:11.738Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "nx-06-endeavour-ejyg7",
@@ -12162,7 +12198,14 @@
     ],
     "downloads": 28,
     "approvedAt": "2026-11-21T22:28:42.551Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "minerva-ro3mx",
@@ -12206,7 +12249,44 @@
     ],
     "downloads": 9,
     "approvedAt": "2026-11-22T08:35:13.839Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 1
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "aloha-oe-rgugc",
@@ -12322,7 +12402,19 @@
     ],
     "downloads": 22,
     "approvedAt": "2026-11-22T08:35:37.158Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 16
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 12
+      }
+    ]
   },
   {
     "id": "the-halcedamian-reaper-u2p2n",
@@ -12386,7 +12478,34 @@
     ],
     "downloads": 11,
     "approvedAt": "2026-11-22T16:50:38.332Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 8
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 5
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-demon-slayer-hjjkl",
@@ -12450,7 +12569,19 @@
     ],
     "downloads": 16,
     "approvedAt": "2026-11-23T02:02:48.819Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "providence-of-atlas-6n6oa",
@@ -12498,7 +12629,19 @@
     ],
     "downloads": 11,
     "approvedAt": "2026-11-24T06:25:34.751Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "space-taxi-mwwg1",
@@ -12514,7 +12657,14 @@
     "utilities": [],
     "downloads": 8,
     "approvedAt": "2026-11-24T06:59:04.834Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "khartu-al-8p7o0",
