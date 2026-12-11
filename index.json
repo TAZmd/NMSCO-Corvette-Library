@@ -7977,7 +7977,14 @@
     ],
     "downloads": 55,
     "approvedAt": "2026-10-13T03:38:43.207Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "gold-sabbath-lvu1e",
@@ -8109,7 +8116,19 @@
     "version": 5,
     "updatedAt": "2026-11-10T06:08:01.083Z",
     "updateNote": "added stellar extractor",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "ambatronus-odcxw",
@@ -8193,7 +8212,24 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-11-01T12:31:04.168Z",
-    "updateNote": "slight appearance update, additional to some utilities"
+    "updateNote": "slight appearance update, additional to some utilities",
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "saud-kruger-dolphin-6jkxa",
@@ -8253,7 +8289,14 @@
     "version": 2,
     "updatedAt": "2026-10-16T18:08:28.715Z",
     "updateNote": "Missing a door I accidentally deleted while in the anomaly.",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "royal-naboo-fighter-ob36u",
@@ -8365,7 +8408,19 @@
     ],
     "downloads": 112,
     "approvedAt": "2026-10-16T22:13:11.270Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "eldridge-67wa9",
@@ -8473,7 +8528,19 @@
     "version": 2,
     "updatedAt": "2026-10-17T04:48:44.530Z",
     "updateNote": "Fixed a issue with the power door",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "chimera-salvager-qq91x",
@@ -8601,7 +8668,14 @@
     ],
     "downloads": 98,
     "approvedAt": "2026-10-17T17:50:37.814Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "steampunk-biplane-iujik",
@@ -8633,7 +8707,14 @@
     ],
     "downloads": 11,
     "approvedAt": "2026-10-18T18:55:57.116Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "valhalla-class-explorer-30z5p",
@@ -8713,7 +8794,19 @@
     "version": 4,
     "updatedAt": "2026-10-22T21:12:05.300Z",
     "updateNote": "Meshed Right Window in front for better aesthetic",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "nautilus-steampunk-motorized-bike-6n194",
@@ -8729,7 +8822,8 @@
     "utilities": [],
     "downloads": 6,
     "approvedAt": "2026-10-19T01:10:23.181Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": []
   },
   {
     "id": "kestrel-04n72",
