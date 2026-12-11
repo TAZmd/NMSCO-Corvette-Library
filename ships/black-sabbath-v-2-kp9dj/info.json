@@ -5,7 +5,7 @@
   "description": "",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 2533,
+  "objectCount": 2531,
   "score": 9.2,
   "utilities": [
     {
@@ -109,10 +109,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "1ee066490c47c00aa9f1bc5675e90508c5d751c4c350ed859f8f70fc78efcc2f",
+  "sha256": "27ef66bb5309b2156c17458b203e80e4fdf211c917e7da748c077115673d5eab",
   "downloads": 0,
   "approvedAt": "2026-12-04T07:24:08.534Z",
-  "version": 3,
-  "updatedAt": "2026-12-11T07:48:17.176Z",
-  "updateNote": "Fixed the back thrusters better"
+  "version": 4,
+  "updatedAt": "2026-12-11T15:38:31.693Z",
+  "updateNote": "Two hull parts were missing"
 }
