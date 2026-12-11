@@ -1,0 +1,51 @@
+{
+  "name": "Planetary Cruiser XIV",
+  "id": "planetary-cruiser-xiv-3a8kk",
+  "submitter": "Malaeus",
+  "description": "tiny little mini ship based on a sand speeder. has most things. scanner under galactic hub sticker. tractor beam doesnt pull items IN just breaks them down and drops in ship.",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 171,
+  "score": 6.8,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "1 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "f9d8629a1d3385df97005f29590ba2780e94fd794d0046159db15e617a125dfe",
+  "downloads": 0,
+  "approvedAt": "2026-12-11T03:58:17.059Z"
+}
