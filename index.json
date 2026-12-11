@@ -5293,7 +5293,14 @@
     "version": 2,
     "updatedAt": "2026-10-09T17:14:39.665Z",
     "updateNote": "Taz identifyed an issue in first person. Problem should be resolved in first person",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "the-end-of-gravity-d5ekh",
@@ -5357,7 +5364,14 @@
     ],
     "downloads": 16,
     "approvedAt": "2026-10-09T11:53:42.332Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "the-farmer-3mkom",
@@ -5405,7 +5419,14 @@
     ],
     "downloads": 12,
     "approvedAt": "2026-10-09T16:31:42.496Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "rum-runner-v4dhb",
@@ -5465,7 +5486,14 @@
     ],
     "downloads": 26,
     "approvedAt": "2026-10-09T16:45:21.229Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "scavenger-gyclz",
@@ -5569,7 +5597,29 @@
     ],
     "downloads": 55,
     "approvedAt": "2026-10-10T00:43:40.459Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "arcadia-rkq0m",
@@ -5641,7 +5691,29 @@
     ],
     "downloads": 30,
     "approvedAt": "2026-10-10T00:43:49.217Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "landspeeder-kteda",
@@ -5669,7 +5741,14 @@
     ],
     "downloads": 26,
     "approvedAt": "2026-10-10T00:49:14.172Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "arwing-h5omm",
@@ -5741,7 +5820,19 @@
     ],
     "downloads": 25,
     "approvedAt": "2026-10-10T00:52:48.328Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "flying-fox-o3sfu",
@@ -5805,7 +5896,14 @@
     ],
     "downloads": 22,
     "approvedAt": "2026-10-10T00:54:14.281Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "laser-8wb36",
@@ -5869,7 +5967,19 @@
     ],
     "downloads": 56,
     "approvedAt": "2026-10-10T00:54:27.604Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "talon-2-ud0c8",
