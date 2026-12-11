@@ -12010,13 +12010,13 @@
   {
     "id": "black-sabbath-v-2-kp9dj",
     "name": "Black Sabbath V.2",
-    "sha256": "1ee066490c47c00aa9f1bc5675e90508c5d751c4c350ed859f8f70fc78efcc2f",
+    "sha256": "27ef66bb5309b2156c17458b203e80e4fdf211c917e7da748c077115673d5eab",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 2533,
+    "objectCount": 2531,
     "score": 9.2,
     "utilities": [
       {
@@ -12122,10 +12122,10 @@
     "downloads": 16,
     "approvedAt": "2026-12-04T07:24:08.534Z",
     "utilVersion": 9,
-    "version": 3,
+    "version": 4,
     "vFix": true,
-    "updatedAt": "2026-12-11T07:48:17.176Z",
-    "updateNote": "Fixed the back thrusters better",
+    "updatedAt": "2026-12-11T15:38:31.693Z",
+    "updateNote": "Two hull parts were missing",
     "updateHistory": [
       {
         "v": 2,
@@ -12136,6 +12136,11 @@
         "v": 3,
         "note": "Fixed the back thrusters better",
         "at": "2026-12-11T07:48:17.176Z"
+      },
+      {
+        "v": 4,
+        "note": "Two hull parts were missing",
+        "at": "2026-12-11T15:38:31.693Z"
       }
     ]
   },
