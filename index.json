@@ -2783,7 +2783,14 @@
     ],
     "downloads": 105,
     "approvedAt": "2026-10-03T12:16:04.241Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "warthog-specops-fn95m",
@@ -2843,7 +2850,14 @@
     ],
     "downloads": 36,
     "approvedAt": "2026-10-03T12:16:16.098Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "sith-fury-interceptor-v3za7",
@@ -2931,7 +2945,14 @@
     ],
     "downloads": 143,
     "approvedAt": "2026-10-04T15:21:04.949Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "chimera-smuggler-r6rm4",
@@ -3043,7 +3064,14 @@
     ],
     "downloads": 31,
     "approvedAt": "2026-10-04T15:50:00.793Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "gryphon-heavy-transport-aygkn",
@@ -3143,7 +3171,14 @@
     ],
     "downloads": 89,
     "approvedAt": "2026-10-04T15:50:10.454Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "sc-moonti-jec0x",
@@ -3199,7 +3234,19 @@
     ],
     "downloads": 42,
     "approvedAt": "2026-10-04T17:50:36.385Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "asterion-the-celestial-ark-dcuwb",
@@ -3255,7 +3302,14 @@
     ],
     "downloads": 34,
     "approvedAt": "2026-10-04T18:01:20.822Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "tornado-6om39",
@@ -3280,7 +3334,14 @@
     "version": 2,
     "updatedAt": "2026-10-19T19:50:40.092Z",
     "updateNote": "image and more parts.",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "atlas-star-ship-ke8ir",
@@ -3348,7 +3409,19 @@
     ],
     "downloads": 76,
     "approvedAt": "2026-10-04T20:23:03.873Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 4
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "switch-blade-cqrfr",
@@ -3432,7 +3505,19 @@
     ],
     "downloads": 34,
     "approvedAt": "2026-10-04T20:32:34.784Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "white-sabbath-92cmp",
