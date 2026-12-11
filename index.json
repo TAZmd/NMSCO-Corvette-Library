@@ -14313,7 +14313,14 @@
     ],
     "downloads": 2,
     "approvedAt": "2026-12-06T03:03:20.338Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 5
+      }
+    ]
   },
   {
     "id": "nms-dialetheia-55b2n",
@@ -14377,7 +14384,14 @@
     ],
     "downloads": 4,
     "approvedAt": "2026-12-06T03:07:41.291Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "nms-discrepant-aanbd",
@@ -14433,7 +14447,14 @@
     ],
     "downloads": 4,
     "approvedAt": "2026-12-06T03:07:56.800Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 5
+      }
+    ]
   },
   {
     "id": "nms-dancing-doctor-3t0h9",
@@ -14489,7 +14510,14 @@
     ],
     "downloads": 7,
     "approvedAt": "2026-12-06T03:08:05.038Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "kihar-sapphire-5e65c",
@@ -14517,7 +14545,34 @@
     ],
     "downloads": 7,
     "approvedAt": "2026-12-06T09:53:21.939Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 5
+      },
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "lodestar-jr1eo",
@@ -14617,7 +14672,14 @@
     ],
     "downloads": 11,
     "approvedAt": "2026-12-08T02:15:51.385Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "riptide-2h938",
@@ -14657,7 +14719,19 @@
     ],
     "downloads": 6,
     "approvedAt": "2026-12-08T02:16:13.286Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "white-sabbath-v-2-unttc",
@@ -14785,7 +14859,19 @@
     ],
     "downloads": 7,
     "approvedAt": "2026-12-08T02:16:24.356Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "hcf05-cobalt-kyh94",
@@ -14837,7 +14923,24 @@
     ],
     "downloads": 6,
     "approvedAt": "2026-12-09T02:55:40.336Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 4
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "who-s-laughin-now-4c8o4",
@@ -14917,7 +15020,19 @@
     ],
     "downloads": 4,
     "approvedAt": "2026-12-10T05:35:12.468Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "unaga-s-last-breath-qg37r",
