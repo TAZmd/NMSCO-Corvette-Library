@@ -1179,7 +1179,19 @@
     ],
     "downloads": 30,
     "approvedAt": "2026-10-01T11:49:32.940Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "federal-corvette-v3-g2ycd",
@@ -1285,7 +1297,14 @@
     "updatedAt": "2026-10-06T12:04:52.159Z",
     "utilVersion": 9,
     "updateNote": "Added 3 Missing Utilities, Signal Booster, Health Station, Hazard Protection Unit.",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "the-360-harvester-1c9on",
@@ -1387,7 +1406,24 @@
     "version": 2,
     "updatedAt": "2026-10-22T09:20:34.068Z",
     "updateNote": "Botanical Pod got rescaled by game so had to fix scale. They blocked Research Stations.",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "quadjumper-gekp7",
@@ -1446,7 +1482,14 @@
     ],
     "downloads": 41,
     "approvedAt": "2026-10-01T12:51:36.503Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "chimera-x-salvager-a0lao",
@@ -1557,7 +1600,14 @@
     ],
     "downloads": 97,
     "approvedAt": "2026-10-02T07:31:42.082Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "thai-fly-by-h70uy",
@@ -1601,7 +1651,14 @@
     ],
     "downloads": 19,
     "approvedAt": "2026-10-02T18:18:39.025Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-hawking-0s1u3",
@@ -1617,7 +1674,14 @@
     "utilities": [],
     "downloads": 16,
     "approvedAt": "2026-10-02T19:12:48.234Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "go-cart-y3uto",
@@ -1638,7 +1702,14 @@
     ],
     "downloads": 10,
     "approvedAt": "2026-10-02T20:14:34.499Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "banshee-medivac-rjf9k",
@@ -1698,7 +1769,14 @@
     ],
     "downloads": 51,
     "approvedAt": "2026-10-03T11:32:01.468Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "basilisk-stealth-bomber-ql699",
@@ -1802,7 +1880,14 @@
     ],
     "downloads": 44,
     "approvedAt": "2026-10-03T11:32:14.094Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "black-wasp-bike-xepbc",
