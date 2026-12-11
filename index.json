@@ -10476,7 +10476,19 @@
     "version": 4,
     "vFix": true,
     "updatedAt": "2026-12-08T06:55:43.655Z",
-    "updateNote": "Fixed Teleporter postition"
+    "updateNote": "Fixed Teleporter postition",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "nephilim-49alz",
@@ -10560,7 +10572,19 @@
     ],
     "downloads": 47,
     "approvedAt": "2026-11-09T17:35:02.047Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "regulus-o689p",
@@ -10680,7 +10704,19 @@
     "version": 3,
     "vFix": true,
     "updatedAt": "2026-11-10T04:51:54.250Z",
-    "updateNote": "had to redo edit"
+    "updateNote": "had to redo edit",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "reaper-s-blade-tn9jb",
@@ -10752,7 +10788,34 @@
     ],
     "downloads": 33,
     "approvedAt": "2026-11-10T02:46:49.080Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 6
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 7
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "barebones-surveyor-efgfd",
@@ -10856,7 +10919,14 @@
     ],
     "downloads": 28,
     "approvedAt": "2026-11-10T03:10:17.386Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "midnight-g73a2",
@@ -10889,7 +10959,14 @@
     ],
     "downloads": 14,
     "approvedAt": "2026-11-10T19:01:23.342Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "orbital-45vr1",
@@ -10961,7 +11038,14 @@
     ],
     "downloads": 21,
     "approvedAt": "2026-11-11T05:32:25.928Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "reaper-s-wrath-qygr5",
@@ -11025,7 +11109,29 @@
     ],
     "downloads": 15,
     "approvedAt": "2026-11-11T19:26:42.040Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 12
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "ed-513-ds-y2kcn",
@@ -11085,7 +11191,24 @@
     ],
     "downloads": 12,
     "approvedAt": "2026-11-12T12:02:08.506Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 5
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "laat-black-sun-glpaj",
@@ -11097,18 +11220,10 @@
     "youtubeUrl": "",
     "imageCount": 1,
     "objectCount": 1746,
-    "score": 6.6,
+    "score": 1.9,
     "utilities": [
       {
         "label": "Base Teleport Module",
-        "value": 1
-      },
-      {
-        "label": "Scanner Room",
-        "value": 1
-      },
-      {
-        "label": "Galactic Trade Terminal",
         "value": 1
       },
       {
@@ -11117,59 +11232,28 @@
       {
         "label": "Mission Radar",
         "value": 1
-      },
-      {
-        "label": "Refiner",
-        "value": 1
-      },
-      {
-        "label": "Nutrition Unit",
-        "value": 1
-      },
-      {
-        "label": "Weapon Rack",
-        "value": 1
-      },
-      {
-        "label": "Hazard Protection Unit",
-        "value": 1
-      },
-      {
-        "label": "Health Station",
-        "value": 1
-      },
-      {
-        "label": "Signal Booster",
-        "value": 1
-      },
-      {
-        "label": "Stellar Extractor Room",
-        "value": 1
-      },
-      {
-        "label": "Autonomous Mining Unit",
-        "value": 1
-      },
-      {
-        "label": "Gas Harvester",
-        "value": 1
-      },
-      {
-        "label": "Oxygen Harvester",
-        "value": 1
-      },
-      {
-        "label": "Antimatter Reactor",
-        "value": 1
-      },
-      {
-        "label": "Appearance Modifier",
-        "value": 1
       }
     ],
     "downloads": 19,
     "approvedAt": "2026-11-13T06:31:50.817Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "laat-republic-elj2f",
