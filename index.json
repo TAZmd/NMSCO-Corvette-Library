@@ -12689,7 +12689,19 @@
     ],
     "downloads": 9,
     "approvedAt": "2026-11-24T14:27:15.637Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-sultan-s-emissary-et9ho",
@@ -12765,7 +12777,14 @@
     "version": 4,
     "vFix": true,
     "updatedAt": "2026-12-05T04:36:36.797Z",
-    "updateNote": "Forgot to add Carpeting in the room"
+    "updateNote": "Forgot to add Carpeting in the room",
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "starcrash-zqvz0",
@@ -12889,7 +12908,19 @@
     ],
     "downloads": 21,
     "approvedAt": "2026-11-25T09:54:38.745Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "toxicity-pzeim",
@@ -12905,7 +12936,14 @@
     "utilities": [],
     "downloads": 1,
     "approvedAt": "2026-11-25T20:24:13.686Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-vaccination-fv71a",
@@ -12921,7 +12959,14 @@
     "utilities": [],
     "downloads": 1,
     "approvedAt": "2026-11-25T20:37:55.675Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "u-s-s-constitution-v2-xz05i",
@@ -12961,7 +13006,14 @@
     ],
     "downloads": 13,
     "approvedAt": "2026-11-27T06:50:18.652Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "sword-of-set-8vlxi",
@@ -13033,7 +13085,14 @@
     ],
     "downloads": 26,
     "approvedAt": "2026-11-27T06:50:27.769Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "cws-dire-wolf-8aedf",
@@ -13097,7 +13156,14 @@
     ],
     "downloads": 12,
     "approvedAt": "2026-11-27T06:51:24.153Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "astraeus-vision-yvkm3",
@@ -13149,7 +13215,19 @@
     ],
     "downloads": 16,
     "approvedAt": "2026-11-27T06:52:23.865Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "u-s-s-entente-dreadnought-class-r1hmb",
@@ -13189,7 +13267,14 @@
     ],
     "downloads": 19,
     "approvedAt": "2026-11-27T06:57:41.099Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "sunbreaker-9zpsb",
