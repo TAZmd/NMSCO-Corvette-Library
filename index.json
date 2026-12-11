@@ -6055,7 +6055,24 @@
     ],
     "downloads": 24,
     "approvedAt": "2026-10-10T01:06:02.566Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "sith-interceptor-uhnzt",
@@ -6123,7 +6140,19 @@
     ],
     "downloads": 39,
     "approvedAt": "2026-10-10T01:06:32.309Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "mentor-2kelt",
@@ -6191,7 +6220,14 @@
     ],
     "downloads": 12,
     "approvedAt": "2026-10-10T01:07:13.541Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "mytiefighter-kbpuo",
@@ -6251,7 +6287,19 @@
     ],
     "downloads": 23,
     "approvedAt": "2026-10-10T01:08:09.490Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "tiereaper-6-w2xqv",
@@ -6355,7 +6403,19 @@
     ],
     "downloads": 14,
     "approvedAt": "2026-10-10T01:08:22.510Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "ringedfighter-3-uk52u",
@@ -6459,7 +6519,24 @@
     ],
     "downloads": 19,
     "approvedAt": "2026-10-10T01:08:52.864Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "normandy-2-qn6gm",
@@ -6563,7 +6640,19 @@
     ],
     "downloads": 91,
     "approvedAt": "2026-10-10T01:09:15.289Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "executioner-2-lemle",
@@ -6655,7 +6744,29 @@
     ],
     "downloads": 90,
     "approvedAt": "2026-10-10T01:09:44.153Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "rusted-clunker-ot7vi",
@@ -6727,7 +6838,14 @@
     "version": 4,
     "updatedAt": "2026-10-12T06:09:47.964Z",
     "updateNote": "Added tractor beam with storage habs shrunk down into the side thruster body \"tested and works good\", fish pond so the sink looks like it has water, trade term and deco.",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "cosmos-miner-b0c6r",
@@ -6776,7 +6894,19 @@
     ],
     "downloads": 34,
     "approvedAt": "2026-10-10T15:58:05.696Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "silver-wings-j9atx",
