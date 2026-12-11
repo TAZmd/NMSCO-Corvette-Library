@@ -1762,15 +1762,39 @@ async function extractZipEntry(bytes, entryName) {
   return null;
 }
 
+const TURRET_TABLE = [
+  ["B_TUR_A", "Photon Cannon Array"],
+  ["B_TUR_B", "Deadeye Cannon"],
+  ["B_TUR_C", "Phase Beam Array"],
+  ["B_TUR_D", "Cyclotron Defence Cannon"],
+  ["B_TUR_E", "Infra-Knife Platform"],
+  ["B_DECO_I", "Torpedo Launcher"],
+  ["B_TUR_G", "Dematerialisation Ray"]
+];
+
+function turretCounts(objectIds) {
+  const counts = new Map();
+  for (const raw of objectIds) {
+    const id = normalizeId(raw);
+    counts.set(id, (counts.get(id) || 0) + 1);
+  }
+  const list = [];
+  for (const [id, name] of TURRET_TABLE) {
+    const n = counts.get(id) || 0;
+    if (n > 0) list.push({ id, name, n });
+  }
+  return list;
+}
+
 function computeShipMeta(objectsText) {
   try {
     const arr = JSON.parse(objectsText);
-    if (!Array.isArray(arr)) return { objectCount: 0, score: 0, utilities: [] };
+    if (!Array.isArray(arr)) return { objectCount: 0, score: 0, utilities: [], turrets: [] };
     const ids = arr.map((o) => o && o.ObjectID).filter(Boolean);
     const { score, utilities } = scoreShip(ids);
-    return { objectCount: arr.length, score, utilities };
+    return { objectCount: arr.length, score, utilities, turrets: turretCounts(ids) };
   } catch (err) {
-    return { objectCount: 0, score: 0, utilities: [] };
+    return { objectCount: 0, score: 0, utilities: [], turrets: [] };
   }
 }
 
@@ -3393,7 +3417,7 @@ async function stageSubmission({ name, submitter, description, patreonUrl, youtu
 
   const info = {
     name, id: slug, submitter: submitter || "", description: description || "", patreonUrl: patreonUrl || "", youtubeUrl: youtubeUrl || "",
-    objectCount: meta.objectCount, score: meta.score, utilities: meta.utilities,
+    objectCount: meta.objectCount, score: meta.score, utilities: meta.utilities, turrets: meta.turrets,
     imageCount: images.length,
     stagedAt: new Date().toISOString()
   };
@@ -3527,6 +3551,7 @@ async function promoteUpdate(slug, stagedInfo, shipBytes, images, env) {
         newInfo.objectCount = stagedInfo.objectCount;
         newInfo.score = stagedInfo.score;
         newInfo.utilities = stagedInfo.utilities;
+        newInfo.turrets = stagedInfo.turrets || [];
         newInfo.version = version;
         newInfo.updatedAt = nowIso;
         newInfo.updateNote = note;
@@ -3555,6 +3580,7 @@ async function promoteUpdate(slug, stagedInfo, shipBytes, images, env) {
     entry.objectCount = stagedInfo.objectCount;
     entry.score = stagedInfo.score;
     entry.utilities = stagedInfo.utilities;
+    entry.turrets = stagedInfo.turrets || [];
     entry.version = version;
     entry.vFix = true;
     entry.updatedAt = nowIso;
@@ -3632,7 +3658,7 @@ async function promotePendingToLibrary(slug, env) {
       id: slug, name: stagedInfo.name, sha256: shipHash, submitter: stagedInfo.submitter || "",
       description: stagedInfo.description || "",
       patreonUrl: stagedInfo.patreonUrl || "", youtubeUrl: stagedInfo.youtubeUrl || "", imageCount,
-      objectCount: stagedInfo.objectCount, score: stagedInfo.score, utilities: stagedInfo.utilities,
+      objectCount: stagedInfo.objectCount, score: stagedInfo.score, utilities: stagedInfo.utilities, turrets: stagedInfo.turrets || [],
       downloads: 0, approvedAt: info.approvedAt, utilVersion: utilCatalogVersion()
     },
     `Add ${stagedInfo.name} to index`
@@ -3736,7 +3762,7 @@ async function promoteLegacyPending(slug, env) {
       id: slug, name: stagedInfo.name, sha256: shipHash, submitter: stagedInfo.submitter || "",
       description: stagedInfo.description || "",
       patreonUrl: stagedInfo.patreonUrl || "", youtubeUrl: stagedInfo.youtubeUrl || "", imageCount,
-      objectCount: stagedInfo.objectCount, score: stagedInfo.score, utilities: stagedInfo.utilities,
+      objectCount: stagedInfo.objectCount, score: stagedInfo.score, utilities: stagedInfo.utilities, turrets: stagedInfo.turrets || [],
       downloads: 0, approvedAt: info.approvedAt, utilVersion: utilCatalogVersion()
     },
     `Add ${stagedInfo.name} to index`
@@ -6282,7 +6308,7 @@ async function runUpdate(env, clicker, shipId, att, newNameRaw, extra = {}) {
   }
 
   let objectsText = "";
-  let meta = { objectCount: entry.objectCount || 0, score: entry.score || 0, utilities: entry.utilities || [] };
+  let meta = { objectCount: entry.objectCount || 0, score: entry.score || 0, utilities: entry.utilities || [], turrets: entry.turrets || [] };
   let check = "";
   if (hasFile) {
     if (!att.bytes && (!att.url || !isDiscordCdnUrl(att.url))) return "Could not read the attached file. Please try again.";
@@ -6311,7 +6337,7 @@ async function runUpdate(env, clicker, shipId, att, newNameRaw, extra = {}) {
     meta: metaChanged ? { description: newDescription, youtubeUrl: newYoutube, patreonUrl: newPatreon } : null,
     submitter: entry.submitter || "", description: entry.description || "",
     patreonUrl: entry.patreonUrl || "", youtubeUrl: entry.youtubeUrl || "",
-    objectCount: meta.objectCount, score: meta.score, utilities: meta.utilities,
+    objectCount: meta.objectCount, score: meta.score, utilities: meta.utilities, turrets: meta.turrets,
     imageCount: hasPhotos ? images.length : 0, stagedAt: new Date().toISOString()
   };
   const packed = packPending(info, objectsText, hasPhotos ? images : []);
@@ -7868,7 +7894,7 @@ async function recalcBatch(env, limit) {
   for (const sh of shards) {
     let changed = false;
     for (const e of sh.list) {
-      if ((e.utilVersion || 0) >= utilCatalogVersion()) continue;
+      if ((e.utilVersion || 0) >= utilCatalogVersion() && Array.isArray(e.turrets)) continue;
       if (done + failed >= limit) {
         remaining++;
         continue;
@@ -7880,6 +7906,7 @@ async function recalcBatch(env, limit) {
         const result = scoreShip(ids);
         e.score = result.score;
         e.utilities = result.utilities;
+        e.turrets = turretCounts(ids);
         e.utilVersion = utilCatalogVersion();
         changed = true;
         done++;
