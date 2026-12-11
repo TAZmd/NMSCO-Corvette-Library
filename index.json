@@ -12010,14 +12010,14 @@
   {
     "id": "black-sabbath-v-2-kp9dj",
     "name": "Black Sabbath V.2",
-    "sha256": "2d7349c83d1ae0a2caaa6408b4b5f5510e7417c47b0486fc771d56689b27a98a",
+    "sha256": "1ee066490c47c00aa9f1bc5675e90508c5d751c4c350ed859f8f70fc78efcc2f",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 2513,
-    "score": 9.4,
+    "objectCount": 2533,
+    "score": 9.2,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -12111,14 +12111,6 @@
         "value": 1
       },
       {
-        "label": "Livestock Unit",
-        "value": 1
-      },
-      {
-        "label": "Automated Feeder",
-        "value": 1
-      },
-      {
         "label": "Plant Tray",
         "value": 1
       },
@@ -12130,10 +12122,22 @@
     "downloads": 16,
     "approvedAt": "2026-12-04T07:24:08.534Z",
     "utilVersion": 9,
-    "version": 2,
+    "version": 3,
     "vFix": true,
-    "updatedAt": "2026-12-05T02:04:44.337Z",
-    "updateNote": "Added livestock and Animal feeder"
+    "updatedAt": "2026-12-11T07:48:17.176Z",
+    "updateNote": "Fixed the back thrusters better",
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Added livestock and Animal feeder",
+        "at": "2026-12-05T02:04:44.337Z"
+      },
+      {
+        "v": 3,
+        "note": "Fixed the back thrusters better",
+        "at": "2026-12-11T07:48:17.176Z"
+      }
+    ]
   },
   {
     "id": "raptor-x5-azs86",
