@@ -5,8 +5,8 @@
   "description": "Jump on the seat behind the Hawking to enter the Sleigh cocpit.",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 377,
-  "score": 3.6,
+  "objectCount": 378,
+  "score": 3.9,
   "utilities": [
     {
       "label": "Base Teleport Module",
@@ -24,8 +24,20 @@
       "value": 1
     },
     {
+      "label": "Refiner",
+      "value": 0.33
+    },
+    {
       "label": "Nutrition Unit",
       "value": 0.5
+    },
+    {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
     },
     {
       "label": "Plant Tray",
@@ -33,10 +45,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "d445f96f3ffd29a7d10ae9a4da75ac0c9721d45911e2512f8d1dbd79a8e796bc",
+  "sha256": "dfa85281517c2a260220d37f01227f0541c728e8641e70576ac81acfb1dbbf9e",
   "downloads": 0,
   "approvedAt": "2026-12-10T17:42:43.627Z",
-  "version": 2,
-  "updatedAt": "2026-12-10T18:04:09.270Z",
-  "updateNote": "Added parts and correction on items"
+  "version": 3,
+  "updatedAt": "2026-12-11T04:41:06.756Z",
+  "updateNote": "Added more tech and more corrections"
 }
