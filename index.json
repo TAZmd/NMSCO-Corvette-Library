@@ -8959,7 +8959,14 @@
     ],
     "downloads": 161,
     "approvedAt": "2026-10-20T12:13:37.487Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "astral-elegance-rudxf",
@@ -9095,7 +9102,24 @@
     ],
     "downloads": 256,
     "approvedAt": "2026-10-24T04:16:24.079Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "millennium-falcon-mk-2-4dy9d",
@@ -9139,7 +9163,14 @@
     ],
     "downloads": 10,
     "approvedAt": "2026-10-26T01:11:53.655Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "millennium-falcon-mk-1-4l3cv",
@@ -9175,7 +9206,14 @@
     ],
     "downloads": 26,
     "approvedAt": "2026-10-26T01:12:00.285Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "millennium-falcon-mk-3-qvnpg",
@@ -9283,7 +9321,14 @@
     ],
     "downloads": 110,
     "approvedAt": "2026-10-26T01:12:06.247Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "nms-big-wheel-for-adults-pgfnq",
@@ -9299,7 +9344,14 @@
     "utilities": [],
     "downloads": 16,
     "approvedAt": "2026-10-27T21:47:33.557Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "iron-bastion-176gd",
@@ -9415,7 +9467,8 @@
     "version": 2,
     "updatedAt": "2026-10-28T00:37:16.253Z",
     "updateNote": "Added missing Tech",
-    "vFix": true
+    "vFix": true,
+    "turrets": []
   },
   {
     "id": "horten-flying-wing-sio4y",
@@ -9459,7 +9512,19 @@
     ],
     "downloads": 44,
     "approvedAt": "2026-10-30T01:34:23.832Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "ed-209-ds-gv26x",
@@ -9484,7 +9549,19 @@
     ],
     "downloads": 10,
     "approvedAt": "2026-10-30T03:22:00.669Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-360-harvester-request-a2z06",
@@ -9580,7 +9657,24 @@
     ],
     "downloads": 34,
     "approvedAt": "2026-11-01T14:22:04.922Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "rhwyng-2hthi",
