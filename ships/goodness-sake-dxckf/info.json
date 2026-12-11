@@ -1,0 +1,32 @@
+{
+  "name": "Goodness' Sake",
+  "id": "goodness-sake-dxckf",
+  "submitter": "4gotAboutDre / ForgotAbtDre",
+  "description": "cockpit entrance on dashboard with other tech. Salvage capable.",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 688,
+  "score": 6,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "8706b41005686913a3a769c455c67fcd13dbb2fd8dc6d49ee92191d8c978158c",
+  "downloads": 0,
+  "approvedAt": "2026-12-11T12:32:42.481Z"
+}
