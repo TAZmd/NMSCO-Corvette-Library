@@ -9734,7 +9734,39 @@
     "version": 3,
     "vFix": true,
     "updatedAt": "2026-11-09T18:47:12.295Z",
-    "updateNote": "switched out 1 of the 3 refiners for a Base-Terminus & some other minor adjustments since the new corvette parts have been added to the No Man's Sky Base Builder App by DjMonkey."
+    "updateNote": "switched out 1 of the 3 refiners for a Base-Terminus & some other minor adjustments since the new corvette parts have been added to the No Man's Sky Base Builder App by DjMonkey.",
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "mgbs-sulaco-1x5z8",
@@ -9790,7 +9822,14 @@
     ],
     "downloads": 21,
     "approvedAt": "2026-11-02T20:19:46.854Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 5
+      }
+    ]
   },
   {
     "id": "cobra-mk4-bqc1g",
@@ -9842,7 +9881,24 @@
     ],
     "downloads": 36,
     "approvedAt": "2026-11-02T22:05:06.443Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 1
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "tsf-1-ndmm7",
@@ -9874,7 +9930,19 @@
     "version": 3,
     "vFix": true,
     "updatedAt": "2026-12-05T00:12:31.912Z",
-    "updateNote": "Updated Images and front end of the ship"
+    "updateNote": "Updated Images and front end of the ship",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "asp-explorer-hijm9",
@@ -9942,7 +10010,24 @@
     ],
     "downloads": 26,
     "approvedAt": "2026-11-07T10:52:02.581Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "sidewinder-08pnd",
@@ -9994,7 +10079,19 @@
     ],
     "downloads": 17,
     "approvedAt": "2026-11-07T10:52:37.612Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "diamondback-explorer-5m45t",
@@ -10058,7 +10155,19 @@
     ],
     "downloads": 26,
     "approvedAt": "2026-11-07T10:53:22.146Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 1
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "viper-mkiii-8pa6a",
@@ -10110,7 +10219,19 @@
     ],
     "downloads": 49,
     "approvedAt": "2026-11-07T16:26:21.879Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "reaper-s-behemoth-mk2-ac17o",
@@ -10178,7 +10299,24 @@
     ],
     "downloads": 33,
     "approvedAt": "2026-11-08T10:03:25.210Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 11
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 6
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "the-queen-of-the-sun-t38ve",
@@ -10207,7 +10345,14 @@
     ],
     "downloads": 11,
     "approvedAt": "2026-11-09T01:54:25.032Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "red-sabbath-v-2-clwwe",
