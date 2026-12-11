@@ -4299,7 +4299,14 @@
     ],
     "downloads": 12,
     "approvedAt": "2026-10-05T02:03:47.342Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "vipergx-h7nhm",
@@ -4387,7 +4394,24 @@
     ],
     "downloads": 33,
     "approvedAt": "2026-10-05T02:04:18.731Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "sable-aoexc",
@@ -4435,7 +4459,14 @@
     ],
     "downloads": 24,
     "approvedAt": "2026-10-05T02:07:07.158Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "ragnarok-xv-2-k27kz",
@@ -4563,7 +4594,19 @@
     "version": 5,
     "updatedAt": "2026-11-26T07:11:42.039Z",
     "updateNote": "Fixed issue ship height and power doors",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "adfx-02-morgan-2crkd",
@@ -4588,7 +4631,14 @@
     ],
     "downloads": 21,
     "approvedAt": "2026-10-05T16:08:07.350Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "the-cutting-remark-0wpc4",
@@ -4648,7 +4698,14 @@
     ],
     "downloads": 31,
     "approvedAt": "2026-10-06T15:35:45.145Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "space-brick-vedux",
@@ -4752,7 +4809,14 @@
     "version": 2,
     "updatedAt": "2026-10-07T15:52:53.273Z",
     "updateNote": "slight tweaks to colossus",
-    "vFix": true
+    "vFix": true,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "vespera-0b5fq",
@@ -4888,7 +4952,14 @@
     ],
     "downloads": 150,
     "approvedAt": "2026-10-08T05:29:34.331Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "cover-art-voyager-7zsbu",
@@ -4980,7 +5051,14 @@
     ],
     "downloads": 34,
     "approvedAt": "2026-10-08T05:46:12.785Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "uscss-golem-5q10a",
@@ -5116,7 +5194,14 @@
     ],
     "downloads": 240,
     "approvedAt": "2026-10-08T18:38:22.011Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "nebula-drift-0omih",
