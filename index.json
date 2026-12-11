@@ -13374,7 +13374,14 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-12-02T10:35:02.013Z",
-    "updateNote": "Removed stellar extractor | replaced cockpit chair with objects for smooth entry from all angles | All Amenities"
+    "updateNote": "Removed stellar extractor | replaced cockpit chair with objects for smooth entry from all angles | All Amenities",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "ss-quasar-99d8h",
@@ -13462,7 +13469,34 @@
     ],
     "downloads": 17,
     "approvedAt": "2026-11-28T12:35:14.223Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 4
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 6
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "gravitational-anomaly-xiv-gl5xu",
@@ -13522,7 +13556,14 @@
     ],
     "downloads": 17,
     "approvedAt": "2026-11-28T19:00:20.178Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 4
+      }
+    ]
   },
   {
     "id": "nova-70hw8",
@@ -13610,7 +13651,19 @@
     "version": 3,
     "vFix": true,
     "updatedAt": "2026-12-02T05:15:48.250Z",
-    "updateNote": "Updated upstairs cockpit chairs missing joysticks. These are seats only not for flying"
+    "updateNote": "Updated upstairs cockpit chairs missing joysticks. These are seats only not for flying",
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 1
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-fury-of-halcedama-1qd6n",
@@ -13686,7 +13739,24 @@
     ],
     "downloads": 18,
     "approvedAt": "2026-11-29T08:18:16.961Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 4
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "scorpion-mr58k",
@@ -13722,7 +13792,8 @@
     ],
     "downloads": 4,
     "approvedAt": "2026-12-02T20:38:33.721Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": []
   },
   {
     "id": "black-sabbath-v-2-kp9dj",
@@ -13859,6 +13930,18 @@
         "note": "Two hull parts were missing",
         "at": "2026-12-11T15:38:31.693Z"
       }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
     ]
   },
   {
@@ -13947,7 +14030,19 @@
     ],
     "downloads": 2,
     "approvedAt": "2026-12-05T00:51:40.066Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 4
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "nexora-aw7o6",
@@ -14039,7 +14134,19 @@
     "version": 2,
     "vFix": true,
     "updatedAt": "2026-12-08T07:13:07.989Z",
-    "updateNote": "Fixed power for feeder and livestock added numbers to storage"
+    "updateNote": "Fixed power for feeder and livestock added numbers to storage",
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "fantom-nabf2",
@@ -14107,7 +14214,34 @@
     ],
     "downloads": 1,
     "approvedAt": "2026-12-05T14:40:16.943Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "nms-incongruity-4kauc",
