@@ -43,7 +43,8 @@
     ],
     "downloads": 7,
     "approvedAt": "2026-09-30T19:13:19.540Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": []
   },
   {
     "id": "cosmoliner-qfgct",
@@ -57,7 +58,14 @@
     "utilities": [],
     "downloads": 7,
     "approvedAt": "2026-09-30T19:13:44.259Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "aquara-rsrvt",
@@ -84,7 +92,8 @@
     ],
     "downloads": 6,
     "approvedAt": "2026-09-30T19:22:59.469Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": []
   },
   {
     "id": "lightspire-4vl3i",
@@ -126,7 +135,14 @@
     ],
     "downloads": 5,
     "approvedAt": "2026-09-30T19:23:43.430Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "frosty-the-snowman-kxlz9",
@@ -149,7 +165,14 @@
     ],
     "downloads": 3,
     "approvedAt": "2026-10-01T05:28:11.644Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "the-niblet-qhrb9",
@@ -184,7 +207,14 @@
     ],
     "downloads": 5,
     "approvedAt": "2026-10-01T05:28:24.250Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "evil-snowman-w4prd",
@@ -198,7 +228,14 @@
     "utilities": [],
     "downloads": 3,
     "approvedAt": "2026-10-01T05:32:29.349Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "flintstones-car-p0e7b",
@@ -212,7 +249,14 @@
     "utilities": [],
     "downloads": 9,
     "approvedAt": "2026-10-01T05:32:44.049Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "party-all-the-time-1hhq7",
@@ -226,7 +270,8 @@
     "utilities": [],
     "downloads": 27,
     "approvedAt": "2026-10-01T05:37:33.740Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": []
   },
   {
     "id": "black-ark-ntzf8",
@@ -292,7 +337,14 @@
     ],
     "downloads": 62,
     "approvedAt": "2026-10-01T06:09:02.771Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "blue-horizon-srndq",
