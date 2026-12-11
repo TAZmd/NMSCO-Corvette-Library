@@ -11281,7 +11281,24 @@
     ],
     "downloads": 12,
     "approvedAt": "2026-11-13T06:31:59.448Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "atlas-redemption-1yc16",
@@ -11302,7 +11319,14 @@
     ],
     "downloads": 7,
     "approvedAt": "2026-11-13T18:51:22.542Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "orion-e7u52",
@@ -11386,7 +11410,14 @@
     ],
     "downloads": 18,
     "approvedAt": "2026-11-14T09:48:44.595Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "atlas-redemption-v2-2az8u",
@@ -11407,7 +11438,14 @@
     ],
     "downloads": 19,
     "approvedAt": "2026-11-14T09:48:58.642Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      }
+    ]
   },
   {
     "id": "blue-bee-bo7em",
@@ -11432,7 +11470,14 @@
     ],
     "downloads": 10,
     "approvedAt": "2026-11-14T20:06:12.505Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "worker-exocraft-mkqqj",
@@ -11448,7 +11493,19 @@
     "utilities": [],
     "downloads": 8,
     "approvedAt": "2026-11-15T02:55:16.776Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "crimson-fondler-6lii8",
@@ -11496,7 +11553,34 @@
     ],
     "downloads": 4,
     "approvedAt": "2026-11-17T18:59:26.144Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 3
+      }
+    ]
   },
   {
     "id": "reaper-s-vengence-2z9yi",
@@ -11564,7 +11648,34 @@
     ],
     "downloads": 22,
     "approvedAt": "2026-11-20T11:12:12.327Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 5
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "yautja-predator-ship-v1ebm",
@@ -11676,7 +11787,14 @@
     ],
     "downloads": 45,
     "approvedAt": "2026-11-20T20:56:43.634Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ]
   },
   {
     "id": "testarossa-m4c81",
@@ -11724,7 +11842,19 @@
     ],
     "downloads": 15,
     "approvedAt": "2026-11-21T14:12:20.834Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 2
+      }
+    ]
   },
   {
     "id": "ophiuchus-0p56t",
