@@ -15718,5 +15718,98 @@
     "downloads": 2,
     "approvedAt": "2026-12-12T01:10:17.974Z",
     "utilVersion": 9
+  },
+  {
+    "id": "santa-s-landspeeder-bmhuc",
+    "name": "Santa's Landspeeder",
+    "sha256": "1bc48f5ee3a3b532e327b197ad0e4f946a10d7a7bec322d04b46a9ee997f2f74",
+    "submitter": "Malaeus",
+    "description": "made a festive version of my landspeeder. this one has the updated captains chair and stuff. i hope you like it :)",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 1,
+    "objectCount": 438,
+    "score": 7.7,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "1 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Staff Builder",
+        "value": 1
+      },
+      {
+        "label": "Ship Research Station",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      },
+      {
+        "label": "Livestock Unit",
+        "value": 1
+      },
+      {
+        "label": "Automated Feeder",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-12T08:04:21.412Z",
+    "utilVersion": 9
   }
 ]
