@@ -13910,10 +13910,10 @@
     "downloads": 17,
     "approvedAt": "2026-12-04T07:24:08.534Z",
     "utilVersion": 9,
-    "version": 4,
+    "version": 5,
     "vFix": true,
-    "updatedAt": "2026-12-11T15:38:31.693Z",
-    "updateNote": "Two hull parts were missing",
+    "updatedAt": "2026-12-12T03:34:34.826Z",
+    "updateNote": "deleted a floating xtra part",
     "updateHistory": [
       {
         "v": 2,
@@ -13929,6 +13929,11 @@
         "v": 4,
         "note": "Two hull parts were missing",
         "at": "2026-12-11T15:38:31.693Z"
+      },
+      {
+        "v": 5,
+        "note": "deleted a floating xtra part",
+        "at": "2026-12-12T03:34:34.826Z"
       }
     ],
     "turrets": [
