@@ -1,0 +1,78 @@
+{
+  "name": "Dreki Light",
+  "id": "dreki-light-sd2t4",
+  "submitter": "Deathtoll",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/DGhVR6Q9PgM?si=AbeRkFNqZd_yxUhD",
+  "objectCount": 291,
+  "score": 7.7,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_G",
+      "name": "Dematerialisation Ray",
+      "n": 3
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "9a330016dbf4c82dec80a4acba5ad6a024acf604c69b0e11b5ae7fae37ac23e7",
+  "downloads": 0,
+  "approvedAt": "2026-12-12T01:10:17.974Z"
+}
