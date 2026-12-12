@@ -112,7 +112,19 @@
   "sha256": "27ef66bb5309b2156c17458b203e80e4fdf211c917e7da748c077115673d5eab",
   "downloads": 0,
   "approvedAt": "2026-12-04T07:24:08.534Z",
-  "version": 4,
-  "updatedAt": "2026-12-11T15:38:31.693Z",
-  "updateNote": "Two hull parts were missing"
+  "version": 5,
+  "updatedAt": "2026-12-12T03:34:34.826Z",
+  "updateNote": "deleted a floating xtra part",
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 3
+    }
+  ]
 }
