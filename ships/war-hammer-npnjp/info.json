@@ -1,0 +1,55 @@
+{
+  "name": "War Hammer",
+  "id": "war-hammer-npnjp",
+  "submitter": "KingSquatch90",
+  "description": "War Hammer is my First Mech Corvette. I hope you find it as fun as i do! I plan on making more builds like this one, Give me your feed back over on my TikTok",
+  "patreonUrl": "",
+  "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy?is_from_webapp=1&sender_device=pc",
+  "objectCount": 229,
+  "score": 5.1,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 0.5
+    },
+    {
+      "label": "Gas Harvester",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 12
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "f747f01b3f64527f538467051217919f53f5bb91a01df17e98a9736cacff5431",
+  "downloads": 0,
+  "approvedAt": "2026-12-13T13:28:37.478Z"
+}
