@@ -15903,5 +15903,61 @@
     "downloads": 9,
     "approvedAt": "2026-12-12T23:00:51.358Z",
     "utilVersion": 9
+  },
+  {
+    "id": "war-hammer-v2-n2c7g",
+    "name": "War Hammer V2",
+    "sha256": "c8e50d04775fc09b877ec58ef236d08cc1eef2aaa15bf77ba1ace8b55897fff0",
+    "submitter": "KingSquatch90",
+    "description": "Added some..... Things",
+    "patreonUrl": "",
+    "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy?is_from_webapp=1&sender_device=pc",
+    "imageCount": 3,
+    "objectCount": 239,
+    "score": 5.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Gas Harvester",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 12
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-13T18:19:50.401Z",
+    "utilVersion": 9
   }
 ]
