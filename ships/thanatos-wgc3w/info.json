@@ -1,0 +1,108 @@
+{
+  "name": "Thanatos",
+  "id": "thanatos-wgc3w",
+  "submitter": "Deathtoll",
+  "description": "THANATOS Greek God Thanatos, is the personification of a peaceful, non-violent death. Amazing ship has almost severything,. Enjoy",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/ujQjZECobxI?si=FHhpUk9mnRl7NIip",
+  "objectCount": 848,
+  "score": 8.6,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Signal Booster",
+      "value": 1
+    },
+    {
+      "label": "Holo-Arena Game Table",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Utopia Build Station",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 4
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "73bb12c21f081b961a0c4d6608d3f7a9f1aa82b08f193d6638cf5c0c4d915b6d",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T05:42:57.760Z"
+}
