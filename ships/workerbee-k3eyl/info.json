@@ -1,0 +1,22 @@
+{
+  "name": "Workerbee",
+  "id": "workerbee-k3eyl",
+  "submitter": "Katz",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 104,
+  "score": 0,
+  "utilities": [],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 2
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "fcedafb53db41ef984ce89f2bc5f1441e8d4a637c3f895258ebcda834dce9279",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T23:17:57.996Z"
+}
