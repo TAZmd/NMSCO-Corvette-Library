@@ -16735,5 +16735,45 @@
     "downloads": 0,
     "approvedAt": "2026-12-14T23:29:26.753Z",
     "utilVersion": 9
+  },
+  {
+    "id": "outlaw-l29m4",
+    "name": "Outlaw",
+    "sha256": "0129212cfdf04ecd1e06664614a7adbabc9d9836c7831e2f89b6c971d69500ae",
+    "submitter": "Cx2Dragon",
+    "description": "Can't beam up to corvette",
+    "patreonUrl": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=a37JgY5CaqM",
+    "imageCount": 1,
+    "objectCount": 228,
+    "score": 4.7,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-14T23:35:59.202Z",
+    "utilVersion": 9
   }
 ]
