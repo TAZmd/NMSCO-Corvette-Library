@@ -1,0 +1,76 @@
+{
+  "name": "The Meridian",
+  "id": "the-meridian-cpt7t",
+  "submitter": "Edgerunner",
+  "description": "Salvage and storage equipment are in the rear.",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/yiQxI6R-0eo",
+  "objectCount": 1121,
+  "score": 7.1,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 1
+    },
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 1
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "8bfd3246e59a335bd745bedea7e4b2488668dd01d0a17e8b2f45c25acbc1b155",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T21:19:50.292Z"
+}
