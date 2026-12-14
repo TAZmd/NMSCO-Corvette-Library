@@ -16506,5 +16506,48 @@
     "downloads": 0,
     "approvedAt": "2026-12-14T21:19:50.292Z",
     "utilVersion": 9
+  },
+  {
+    "id": "mule-qfxj8",
+    "name": "Mule",
+    "sha256": "8c25502ffc6a50d6f10bb10e4450f330e461c69bdc1ee877412ef447b8b154b9",
+    "submitter": "Katz",
+    "description": "",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 1,
+    "objectCount": 742,
+    "score": 0.9,
+    "utilities": [
+      {
+        "label": "2 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-14T23:17:21.849Z",
+    "utilVersion": 9
   }
 ]
