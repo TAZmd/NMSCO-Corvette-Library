@@ -16549,5 +16549,48 @@
     "downloads": 0,
     "approvedAt": "2026-12-14T23:17:21.849Z",
     "utilVersion": 9
+  },
+  {
+    "id": "vagrant-2inls",
+    "name": "Vagrant",
+    "sha256": "a395af4f1c78c67a486872e58d2fc8735723a9ac14ff42fbf3284a1d37cfec59",
+    "submitter": "Katz",
+    "description": "",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 1,
+    "objectCount": 1149,
+    "score": 0.9,
+    "utilities": [
+      {
+        "label": "8 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-14T23:17:31.658Z",
+    "utilVersion": 9
   }
 ]
