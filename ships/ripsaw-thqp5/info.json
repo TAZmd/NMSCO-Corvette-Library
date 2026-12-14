@@ -1,0 +1,36 @@
+{
+  "name": "Ripsaw",
+  "id": "ripsaw-thqp5",
+  "submitter": "Phantom Abyss 469",
+  "description": "Stand on front step look at the middle of the seat to board, 3rd pic",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 88,
+  "score": 3,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "c8b142ddb43ddb42848af15ebde71411f2c9a9b4e56f067d802e1079a0435824",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T16:12:50.706Z"
+}
