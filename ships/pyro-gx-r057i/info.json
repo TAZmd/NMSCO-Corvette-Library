@@ -1,0 +1,71 @@
+{
+  "name": "Pyro GX",
+  "id": "pyro-gx-r057i",
+  "submitter": "Deathtoll",
+  "description": "Pyro GX this ship is from the 1990s PC game called Descent packed with lots of tech inside. Very maneuverable, quick, small, easy to get in small landing area, good fighter",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/RlC3GukJnhg?si=qp7Z4vSo5od_N87u",
+  "objectCount": 79,
+  "score": 5.7,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 0.5
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 4
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 4
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "5cdbe86705be3dbf6a9180c0faf6de3e9300544a5a38fd207f4cd4134804a275",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T05:43:11.405Z"
+}
