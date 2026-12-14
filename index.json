@@ -16276,5 +16276,121 @@
     "downloads": 3,
     "approvedAt": "2026-12-14T06:17:13.508Z",
     "utilVersion": 9
+  },
+  {
+    "id": "the-scarab-0mj1f",
+    "name": "The Scarab",
+    "sha256": "90ec0e3872c498dc99e47404af5857cb61d0ff4862635b30bd18c12d8de77f6e",
+    "submitter": "Angelis72",
+    "description": "",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 678,
+    "score": 9,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Staff Builder",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
+        "value": 1
+      },
+      {
+        "label": "Exocraft Research Station",
+        "value": 1
+      },
+      {
+        "label": "Ship Research Station",
+        "value": 1
+      },
+      {
+        "label": "Exosuit Research Station",
+        "value": 1
+      },
+      {
+        "label": "Multi-Tool Research Station",
+        "value": 1
+      },
+      {
+        "label": "Gas Harvester",
+        "value": 1
+      },
+      {
+        "label": "Oxygen Harvester",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      },
+      {
+        "label": "Plant Tray",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 3
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-14T15:43:57.247Z",
+    "utilVersion": 9
   }
 ]
