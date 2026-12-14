@@ -1,0 +1,22 @@
+{
+  "name": "Xthelion",
+  "id": "xthelion-dxpcb",
+  "submitter": "Katz",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 103,
+  "score": 0,
+  "utilities": [],
+  "turrets": [
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "5dd9a68fb229e44e9d3f64e753af0e049341ee2aff0bcb395745c74e1d291d1e",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T23:27:53.300Z"
+}
