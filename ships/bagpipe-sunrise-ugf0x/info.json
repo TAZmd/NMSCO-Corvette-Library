@@ -1,0 +1,27 @@
+{
+  "name": "Bagpipe Sunrise",
+  "id": "bagpipe-sunrise-ugf0x",
+  "submitter": "Katz",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 103,
+  "score": 1.5,
+  "utilities": [
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 1
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "0430011011a10dadbb7c2056b5ea47c6c69dbcc7e41d42c21b8db03277e7178f",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T23:28:25.794Z"
+}
