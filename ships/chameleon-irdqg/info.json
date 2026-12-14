@@ -1,0 +1,22 @@
+{
+  "name": "Chameleon",
+  "id": "chameleon-irdqg",
+  "submitter": "Katz",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 103,
+  "score": 0,
+  "utilities": [],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 2
+    }
+  ],
+  "imageCount": 1,
+  "sha256": "5302a98dff6916d1999a897c1fdb50f624e7f00d67ed8e43c465004b5389eaf5",
+  "downloads": 0,
+  "approvedAt": "2026-12-14T23:27:59.792Z"
+}
