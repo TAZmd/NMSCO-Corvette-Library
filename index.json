@@ -16775,5 +16775,65 @@
     "downloads": 1,
     "approvedAt": "2026-12-14T23:35:59.202Z",
     "utilVersion": 9
+  },
+  {
+    "id": "general-war-jeff-juiat",
+    "name": "General war Jeff",
+    "sha256": "1cc93cb859f88b91214d0b917d4f48a1c94baba4c69c45f3d1759a4cddab9a57",
+    "submitter": "KingSquatch90",
+    "description": "Have Fun with General War Jeff. Hope he is to your liking, Second Mech ove built so far. Next one is gonna be somethin else as well! Stay frosty yall",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 300,
+    "score": 6.6,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Gas Harvester",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 12
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-15T10:49:14.375Z",
+    "utilVersion": 9
   }
 ]
