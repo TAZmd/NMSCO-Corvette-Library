@@ -16927,5 +16927,54 @@
     "downloads": 0,
     "approvedAt": "2026-12-15T23:50:44.714Z",
     "utilVersion": 9
+  },
+  {
+    "id": "the-vacation-0pvox",
+    "name": "The Vacation",
+    "sha256": "317de36e37091f109117ae42ccc5d391e720a1af5613f0266c7fc18b9f785f75",
+    "submitter": "Zapper",
+    "description": "The cockpit is in the driver seat, so stand behind it to get the prompt. Bring a passenger in the right side back seat!",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 469,
+    "score": 6.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "Appearance Modifier",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_A",
+        "name": "Photon Cannon Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-15T23:50:59.325Z",
+    "utilVersion": 9
   }
 ]
