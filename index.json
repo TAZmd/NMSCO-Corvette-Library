@@ -16835,5 +16835,56 @@
     "downloads": 0,
     "approvedAt": "2026-12-15T10:49:14.375Z",
     "utilVersion": 9
+  },
+  {
+    "id": "witches-and-broomsticks-e8ais",
+    "name": "Witches  and Broomsticks",
+    "sha256": "f61b0bf4dd49d6327053e707aaf9b8491b4b71fbaf2625f42c62b16951949326",
+    "submitter": "Satir_",
+    "description": "Acces the cockpit at the blanket. beaming down and up works, sometimes beaming up might fling you in the air.. don't move, you'll land on the bed",
+    "patreonUrl": "",
+    "youtubeUrl": "https://youtu.be/ihPr3JqPM_o?si=AeoS6LyqGLsBSAUK",
+    "imageCount": 1,
+    "objectCount": 116,
+    "score": 5.3,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-15T19:21:19.289Z",
+    "utilVersion": 9
   }
 ]
