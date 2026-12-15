@@ -16886,5 +16886,46 @@
     "downloads": 1,
     "approvedAt": "2026-12-15T19:21:19.289Z",
     "utilVersion": 9
+  },
+  {
+    "id": "u-s-s-constitution-ncc-1700-v2-thnx1",
+    "name": "U.S.S. Constitution NCC-1700 (v2)",
+    "sha256": "8f034d77eee68762d8522bf07b4e7cf60c63fbdf1f8c990c660785a7b566bfc7",
+    "submitter": "k_flynn",
+    "description": "This is a complete refit from the original, including interior cockpit, teleporter, and Galactic Trade terminal.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 341,
+    "score": 5.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "4 Storage containers"
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      }
+    ],
+    "turrets": [],
+    "downloads": 0,
+    "approvedAt": "2026-12-15T23:50:44.714Z",
+    "utilVersion": 9
   }
 ]
