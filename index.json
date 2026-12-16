@@ -16433,13 +16433,13 @@
   {
     "id": "the-meridian-cpt7t",
     "name": "The Meridian",
-    "sha256": "8bfd3246e59a335bd745bedea7e4b2488668dd01d0a17e8b2f45c25acbc1b155",
+    "sha256": "28161d7217d0b2af5f94a4953f18849cf778c94e47c32f49cd650974147e01db",
     "submitter": "Edgerunner",
     "description": "Salvage and storage equipment are in the rear.",
     "patreonUrl": "",
     "youtubeUrl": "https://youtu.be/yiQxI6R-0eo",
     "imageCount": 3,
-    "objectCount": 1121,
+    "objectCount": 1111,
     "score": 7.1,
     "utilities": [
       {
@@ -16505,7 +16505,18 @@
     ],
     "downloads": 3,
     "approvedAt": "2026-12-14T21:19:50.292Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Removed Watertight headrest to remove ockpit collision",
+        "at": "2026-12-16T05:54:22.840Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-16T05:54:22.840Z",
+    "updateNote": "Removed Watertight headrest to remove ockpit collision"
   },
   {
     "id": "mule-qfxj8",
