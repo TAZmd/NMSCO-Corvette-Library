@@ -17275,5 +17275,52 @@
     "downloads": 2,
     "approvedAt": "2026-12-17T02:25:12.285Z",
     "utilVersion": 9
+  },
+  {
+    "id": "u-s-s-enterprise-nx-01-k4gyf",
+    "name": "U.S.S. Enterprise NX-01",
+    "sha256": "6b885427c953137a48de9b677383902e5958cb9a518c5c094cde53f775ef6fa4",
+    "submitter": "k_flynn",
+    "description": "Complete refit, updated with hidden bridge cockpit, updated warp nacelles, saucer section, working transporters, etc.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 320,
+    "score": 5.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "2 Storage containers"
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-17T11:15:01.127Z",
+    "utilVersion": 9
   }
 ]
