@@ -17147,13 +17147,13 @@
   {
     "id": "seraphim-jybga",
     "name": "Seraphim",
-    "sha256": "5da882f26a2dc523b7d155a28cf5ca02398822714bebd12d39e389dc1e3c93dd",
+    "sha256": "6c0cdfad6279a7aec2e471436d4ac9b8365f25de85c3de1c979eef8dd94bdbb0",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 1007,
+    "objectCount": 1113,
     "score": 9.3,
     "utilities": [
       {
@@ -17274,7 +17274,18 @@
     ],
     "downloads": 7,
     "approvedAt": "2026-12-17T02:25:12.285Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "The name of the ship was added on the backside...thx milfncookies!",
+        "at": "2026-12-18T18:12:12.942Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-18T18:12:12.942Z",
+    "updateNote": "The name of the ship was added on the backside...thx milfncookies!"
   },
   {
     "id": "u-s-s-enterprise-nx-01-k4gyf",
