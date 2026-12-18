@@ -5,7 +5,7 @@
   "description": "",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 1007,
+  "objectCount": 1113,
   "score": 9.3,
   "utilities": [
     {
@@ -125,7 +125,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "5da882f26a2dc523b7d155a28cf5ca02398822714bebd12d39e389dc1e3c93dd",
+  "sha256": "6c0cdfad6279a7aec2e471436d4ac9b8365f25de85c3de1c979eef8dd94bdbb0",
   "downloads": 0,
-  "approvedAt": "2026-12-17T02:25:12.285Z"
+  "approvedAt": "2026-12-17T02:25:12.285Z",
+  "version": 2,
+  "updatedAt": "2026-12-18T18:12:12.942Z",
+  "updateNote": "The name of the ship was added on the backside...thx milfncookies!"
 }
