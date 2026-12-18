@@ -1,0 +1,114 @@
+{
+  "name": "Hunter Killer MK2",
+  "id": "hunter-killer-mk2-h4jac",
+  "submitter": "Aresmar",
+  "description": "The successor to Hunter Killer Orca build for the Anniversary celebration of Aresmar Shipyards.",
+  "patreonUrl": "https://www.patreon.com/aresmar",
+  "youtubeUrl": "https://www.youtube.com/watch?v=cJoBIvCsoqo",
+  "objectCount": 1159,
+  "score": 9.1,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Signal Booster",
+      "value": 1
+    },
+    {
+      "label": "Exocraft Research Station",
+      "value": 1
+    },
+    {
+      "label": "Ship Research Station",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Utopia Build Station",
+      "value": 1
+    },
+    {
+      "label": "Autonomous Mining Unit",
+      "value": 1
+    },
+    {
+      "label": "Gas Harvester",
+      "value": 1
+    },
+    {
+      "label": "Oxygen Harvester",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_G",
+      "name": "Dematerialisation Ray",
+      "n": 3
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "a9fc262a06bc4be842314768c8851857d705886d5ab6c0b0905502f2aec90cfc",
+  "downloads": 0,
+  "approvedAt": "2026-12-18T20:40:27.512Z"
+}
