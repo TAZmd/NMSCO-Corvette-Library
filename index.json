@@ -17504,5 +17504,44 @@
     "downloads": 12,
     "approvedAt": "2026-12-18T20:40:27.512Z",
     "utilVersion": 9
+  },
+  {
+    "id": "ups-space-truck-2tft7",
+    "name": "UPS Space Truck",
+    "sha256": "5cf95dafa7fe237836f7e83dc72b50e2bcd49180b9fca1ff38bcf353d45f1e50",
+    "submitter": "Bowser",
+    "description": "Storage and basic tech",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 380,
+    "score": 3.4,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-19T19:37:25.729Z",
+    "utilVersion": 9
   }
 ]
