@@ -12706,14 +12706,14 @@
   {
     "id": "the-sultan-s-emissary-et9ho",
     "name": "The Sultan's Emissary",
-    "sha256": "3894ab8488adf935151843915ffea481f7d745ee77e77363083a87f85915312c",
+    "sha256": "361f1e5229f031593267e48106f4f35715c32f56e453424c494c913e007cd002",
     "submitter": "Oudi (Oudster)",
     "description": "Royal Space Galleon, 5 decks (3 hull decks, 2 upper decks) with Legion habs throughout....all 12 plants in planters, medical wing, residential wing, 3 wide cockpit on portside...nav lights installed...Entrances to hull marked by yellow lights.",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 2,
-    "objectCount": 456,
-    "score": 7.8,
+    "objectCount": 463,
+    "score": 7.9,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -12767,6 +12767,10 @@
         "value": 1
       },
       {
+        "label": "Appearance Modifier",
+        "value": 1
+      },
+      {
         "label": "Plant Tray",
         "value": 1
       }
@@ -12774,15 +12778,27 @@
     "downloads": 35,
     "approvedAt": "2026-11-25T06:08:06.711Z",
     "utilVersion": 9,
-    "version": 4,
+    "version": 5,
     "vFix": true,
-    "updatedAt": "2026-12-05T04:36:36.797Z",
-    "updateNote": "Forgot to add Carpeting in the room",
+    "updatedAt": "2026-12-19T21:56:12.649Z",
+    "updateNote": "Added a Outfit editor in the main galley (Far back Starboard side) and 8 bytebeat devices near the TV on the main deck",
     "turrets": [
       {
         "id": "B_TUR_B",
         "name": "Deadeye Cannon",
         "n": 2
+      }
+    ],
+    "updateHistory": [
+      {
+        "v": 4,
+        "note": "Forgot to add Carpeting in the room",
+        "at": "2026-12-05T04:36:36.797Z"
+      },
+      {
+        "v": 5,
+        "note": "Added a Outfit editor in the main galley (Far back Starboard side) and 8 bytebeat devices near the TV on the main deck",
+        "at": "2026-12-19T21:56:12.649Z"
       }
     ]
   },
