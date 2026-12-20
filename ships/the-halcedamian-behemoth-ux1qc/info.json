@@ -1,0 +1,64 @@
+{
+  "name": "The Halcedamian Behemoth",
+  "id": "the-halcedamian-behemoth-ux1qc",
+  "submitter": "Reaper",
+  "description": "Mk.2. Still learning interior decorating.",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 414,
+  "score": 2.8,
+  "utilities": [
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Utopia Build Station",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 3
+    },
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 3
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 3
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "ac54c18079f7951dad94f17d7cb48f14646db428e6a52215643f45b87925fd67",
+  "downloads": 0,
+  "approvedAt": "2026-12-20T18:34:06.809Z"
+}
