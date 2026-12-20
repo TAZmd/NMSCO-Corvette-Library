@@ -1,0 +1,66 @@
+{
+  "name": "The Cattle Rustler",
+  "id": "the-cattle-rustler-gu8ab",
+  "submitter": "KingSquatch90",
+  "description": "Have fun with my first Offical U.F.O. ship, i hope you find as much fun with it as i did. Much Love from Sasquatch!",
+  "patreonUrl": "",
+  "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy?is_from_webapp=1&sender_device=pc",
+  "objectCount": 409,
+  "score": 4.5,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Refiner",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Signal Booster",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Utopia Build Station",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "6126ee7dcafdf3ff71d2e8162ecab49547e52665b38dc902ed34d913a3efa163",
+  "downloads": 0,
+  "approvedAt": "2026-12-20T16:42:35.688Z"
+}
