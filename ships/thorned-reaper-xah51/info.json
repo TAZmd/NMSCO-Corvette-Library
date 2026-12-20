@@ -1,0 +1,77 @@
+{
+  "name": "Thorned Reaper",
+  "id": "thorned-reaper-xah51",
+  "submitter": "MiLf&CoOkIeS",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 352,
+  "score": 5.5,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 0.33
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Signal Booster",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Plant Tray",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 2
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_G",
+      "name": "Dematerialisation Ray",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "3090bfcc8fa228d2f8b9f3d97e9da910374900712db4c451f615499d7afdbc9d",
+  "downloads": 0,
+  "approvedAt": "2026-12-20T02:50:57.376Z"
+}
