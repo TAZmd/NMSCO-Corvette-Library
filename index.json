@@ -18040,5 +18040,64 @@
     "downloads": 1,
     "approvedAt": "2026-12-21T06:06:17.485Z",
     "utilVersion": 9
+  },
+  {
+    "id": "cosmic-fighter-qtnrg",
+    "name": "Cosmic Fighter",
+    "sha256": "06f90a4290da723a17cc6ec048f98200e5e887e336ffaa0fa9e326a3e0177a45",
+    "submitter": "Deathtoll",
+    "description": "Fast fighter, has allot of tech",
+    "patreonUrl": "",
+    "youtubeUrl": "https://youtu.be/aJybyEJarOo?si=lMaycH2UmbnCc5xF",
+    "imageCount": 2,
+    "objectCount": 204,
+    "score": 5.5,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Plant Tray",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-21T14:51:40.536Z",
+    "utilVersion": 9
   }
 ]
