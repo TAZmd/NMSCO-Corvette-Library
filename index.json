@@ -17964,5 +17964,81 @@
     "downloads": 0,
     "approvedAt": "2026-12-21T06:06:08.445Z",
     "utilVersion": 9
+  },
+  {
+    "id": "girls-night-out-770hu",
+    "name": "Girls Night Out!",
+    "sha256": "7a6bf974d068b64df1f731326eaa185af5705f70fb3b116a34625e5d4cb9be1a",
+    "submitter": "KingSquatch90",
+    "description": "This was such an enjoyable Build, Really adopted the Drunk Ladies Night Out Vibes (According to some Female Family members lol) Keep an eye out for the next ships to come! Ol Sasquatch is just getting warmed up!",
+    "patreonUrl": "",
+    "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy/video/7721136439731309838?is_from_webapp=1&sender_device=pc",
+    "imageCount": 3,
+    "objectCount": 845,
+    "score": 7.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Staff Builder",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      },
+      {
+        "label": "Fishpond",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-21T06:06:17.485Z",
+    "utilVersion": 9
   }
 ]
