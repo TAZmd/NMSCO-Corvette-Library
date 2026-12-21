@@ -1,0 +1,82 @@
+{
+  "name": "Toaster (more than meets the rye)",
+  "id": "toaster-more-than-meets-the-rye-coqqv",
+  "submitter": "Deathtoll",
+  "description": "Enter cockpit top of the stairs hologram on pedestle, has allot of tech decorations and Toaster is hiding a secret. Enjoy!",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/EVX4eI7Ojgg?si=wWNA4AjFAxUfbGRz",
+  "objectCount": 737,
+  "score": 6.3,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    },
+    {
+      "label": "Plant Tray",
+      "value": 1
+    },
+    {
+      "label": "Fishpond",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 3
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "2e52c2122b4a3509a0961b5d9e64b5a711c8ed438e0d9733dace817c82dd9624",
+  "downloads": 0,
+  "approvedAt": "2026-12-21T04:31:38.853Z"
+}
