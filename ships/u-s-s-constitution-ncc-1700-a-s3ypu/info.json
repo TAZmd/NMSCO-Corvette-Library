@@ -1,0 +1,46 @@
+{
+  "name": "U.S.S. Constitution NCC-1700-A",
+  "id": "u-s-s-constitution-ncc-1700-a-s3ypu",
+  "submitter": "k_flynn",
+  "description": "5th Full Hull Refit, includes Ship Transporter and Galactic Trade Terminal. Small parts (under 600) count, so should work great for Consle/PC systems.",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 486,
+  "score": 5.1,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "4 Storage containers"
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "a9a9a7e2826275e65c357c324966ee74884acabc8ea60c20b28b3c0a18258b20",
+  "downloads": 0,
+  "approvedAt": "2026-12-22T05:18:47.197Z"
+}
