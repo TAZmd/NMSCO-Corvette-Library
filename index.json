@@ -18208,5 +18208,52 @@
     "downloads": 0,
     "approvedAt": "2026-12-22T05:18:47.197Z",
     "utilVersion": 9
+  },
+  {
+    "id": "u-s-s-entente-dn-2120-a-g2ijy",
+    "name": "U.S.S. Entente DN-2120-A",
+    "sha256": "60ec49cef3dd83730eea10bedca335346cc7a67b50d7d0ab4781904dd54f07c4",
+    "submitter": "k_flynn",
+    "description": "5th Full Hull Refit, includes Ship Transporter and Galactic Trade Terminal. Small parts (under 600) count, so should work great for Consle/PC systems.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 569,
+    "score": 5.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "4 Storage containers"
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 3
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-22T05:19:08.149Z",
+    "utilVersion": 9
   }
 ]
