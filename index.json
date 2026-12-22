@@ -18114,5 +18114,52 @@
     "downloads": 4,
     "approvedAt": "2026-12-21T14:51:40.536Z",
     "utilVersion": 9
+  },
+  {
+    "id": "nx-01-a-enterprise-7mm14",
+    "name": "NX-01-A Enterprise",
+    "sha256": "fa63ec27a1cea9623caea4d0824765f1e405337c084d2f1c0751a584053eaa5a",
+    "submitter": "k_flynn",
+    "description": "5th Full Hull Refit, includes Ship Transporter and Galactic Trade Terminal. Small parts (under 600) count, so should work great for Consle/PC systems.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 444,
+    "score": 5.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "2 Storage containers"
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-22T05:16:07.098Z",
+    "utilVersion": 9
   }
 ]
