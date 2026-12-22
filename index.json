@@ -18255,5 +18255,50 @@
     "downloads": 0,
     "approvedAt": "2026-12-22T05:19:08.149Z",
     "utilVersion": 9
+  },
+  {
+    "id": "auld-lang-runner-qiy2e",
+    "name": "Auld Lang Runner",
+    "sha256": "8ab2bc40dbbc823a0cbd3ccdd06f52b98a8db9ef9e9314196dd7af99d9cb837d",
+    "submitter": "Malaeus",
+    "description": "just a fun party ship for new years. has the basic amenities as well as two giant tubes of lights. happy new year (the lettering is all panels and can be deleted in bulk if you dont want it) camera cockpit above, and captains chair cockpit below.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 1431,
+    "score": 4.7,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 4
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 4
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-22T05:19:36.502Z",
+    "utilVersion": 9
   }
 ]
