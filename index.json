@@ -17856,14 +17856,14 @@
   {
     "id": "andromeda-1f78i",
     "name": "Andromeda",
-    "sha256": "324a0a77374f490cf1cb543807c0067756f24b55de3a848928a270f77df92769",
+    "sha256": "8df42c5f280a2e48733531bccddf1dedb719d126c38ef0d258cd645cdb919bf5",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 590,
-    "score": 8.7,
+    "objectCount": 591,
+    "score": 8.8,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -17929,6 +17929,10 @@
         "value": 1
       },
       {
+        "label": "Stellar Extractor Room",
+        "value": 1
+      },
+      {
         "label": "Autonomous Mining Unit",
         "value": 1
       },
@@ -17963,7 +17967,18 @@
     ],
     "downloads": 8,
     "approvedAt": "2026-12-21T06:06:08.445Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Added stellar miner",
+        "at": "2026-12-22T01:08:34.684Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-22T01:08:34.684Z",
+    "updateNote": "Added stellar miner"
   },
   {
     "id": "girls-night-out-770hu",
