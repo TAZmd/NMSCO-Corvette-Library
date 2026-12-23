@@ -1,12 +1,12 @@
 {
-  "name": "Starward",
+  "name": "ISV Starward",
   "id": "starward-jm70e",
   "submitter": "Lord Commander Bean",
-  "description": "",
+  "description": "Best way to enter cockpit is by standing behind chair and looking down. Any issues please let me know.",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 703,
-  "score": 6.8,
+  "objectCount": 943,
+  "score": 8.6,
   "utilities": [
     {
       "label": "Base Teleport Module",
@@ -18,6 +18,10 @@
     },
     {
       "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
       "value": 1
     },
     {
@@ -44,11 +48,19 @@
       "value": 1
     },
     {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
       "label": "Hazard Protection Unit",
       "value": 1
     },
     {
       "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Signal Booster",
       "value": 1
     },
     {
@@ -85,7 +97,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "b09181669d0e4ab3ff8e010bf607872463cdc6f6616620e3480d4e418dff2085",
+  "sha256": "3945b85668d40f4869a81fcd97529c5a404c8c078fea61321cbce0faf35e94e2",
   "downloads": 0,
-  "approvedAt": "2026-12-12T23:00:51.358Z"
+  "approvedAt": "2026-12-12T23:00:51.358Z",
+  "version": 2,
+  "updatedAt": "2026-12-23T04:28:53.239Z",
+  "updateNote": "Added a concealed tractor beam, redesigned science area with Utopia stations, integrated refiners, reactor containment glass and cockpit displays. Fixed intermittent cockpit exit issues."
 }
