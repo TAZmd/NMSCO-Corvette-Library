@@ -1,0 +1,84 @@
+{
+  "name": "Halcedamian Falcon",
+  "id": "halcedamian-falcon-id7vc",
+  "submitter": "Reaper",
+  "description": "Mk.3.",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 285,
+  "score": 6.2,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 0.5
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Utopia Build Station",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 3
+    },
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 3
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 4
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "222acf6dffcc05a06b2039107e67a78a8295a3aa0b6da788926c14717228ae0d",
+  "downloads": 0,
+  "approvedAt": "2026-12-23T23:39:45.733Z"
+}
