@@ -1,0 +1,31 @@
+{
+  "name": "Exo Mech MK1",
+  "id": "exo-mech-mk1-d4hbg",
+  "submitter": "KingSquatch90",
+  "description": "Check out the Video Here!",
+  "patreonUrl": "",
+  "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy/video/7722277506136411406?is_from_webapp=1&sender_device=pc",
+  "objectCount": 124,
+  "score": 3,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "bfc4949535559cc55f7fc2c7038e70d897b35fbcdfecac0abd584f7b6a3bfa3f",
+  "downloads": 0,
+  "approvedAt": "2026-12-23T00:04:42.838Z"
+}
