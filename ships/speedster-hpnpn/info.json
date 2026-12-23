@@ -1,0 +1,44 @@
+{
+  "name": "Speedster",
+  "id": "speedster-hpnpn",
+  "submitter": "Deathtoll",
+  "description": "Enter cockpit from the top of the ship using the smaller cockpit. Good 1st person view or 3rd person view",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/ILnOhDjKDqM?si=KKnwJOwP9ZKvcmGn",
+  "objectCount": 464,
+  "score": 3.2,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "2 Storage containers"
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 3
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "99cb3df54b01d36b22da32584a96b00ddfa6acacbbf3bdba04609e1465e1908a",
+  "downloads": 0,
+  "approvedAt": "2026-12-23T17:08:17.200Z"
+}
