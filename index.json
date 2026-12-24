@@ -18653,5 +18653,77 @@
     "downloads": 0,
     "approvedAt": "2026-12-24T07:00:12.926Z",
     "utilVersion": 9
+  },
+  {
+    "id": "hammer-85dq6",
+    "name": "Hammer",
+    "sha256": "8617b79ddf9a902e3fcfc1d49b79932d1ac015c8a2b4f7d8b80be479cf3e01b3",
+    "submitter": "Deathtoll",
+    "description": "Hammer is a build I did for someone and too good not to share, good little hauler or for combat. x2 tractor beam and allot of tech.",
+    "patreonUrl": "",
+    "youtubeUrl": "https://youtu.be/AGQe4ikOlhA?si=pgrmPg--cagy_ukr",
+    "imageCount": 1,
+    "objectCount": 334,
+    "score": 7.2,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "20 Storage containers"
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 3
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-24T18:22:55.607Z",
+    "utilVersion": 9
   }
 ]
