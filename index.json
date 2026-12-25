@@ -18828,5 +18828,69 @@
     "downloads": 0,
     "approvedAt": "2026-12-25T15:15:46.088Z",
     "utilVersion": 9
+  },
+  {
+    "id": "sentinel-drone-3b8f-7atnu",
+    "name": "Sentinel Drone 3b8f",
+    "sha256": "0a43aca8cb1841a9b8b87372963312d33de515da4b9448e197765cd7bf1ce30f",
+    "submitter": "Malaeus",
+    "description": "a fun giant sentinel. interior still needs some work. but its fun! ill upload some updates as i go.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 380,
+    "score": 7.1,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "Tractor Beam",
+        "value": 1
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Staff Builder",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-25T21:01:15.405Z",
+    "utilVersion": 9
   }
 ]
