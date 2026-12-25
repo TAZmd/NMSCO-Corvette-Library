@@ -1,0 +1,42 @@
+{
+  "name": "D'Kyr Cruiser",
+  "id": "d-kyr-cruiser-yqxki",
+  "submitter": "k_flynn",
+  "description": "Vulcan D'Kyr Class Cruiser",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 256,
+  "score": 2.3,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "8 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "6cd81107486882891ef708c96f3de2124cc80b9c3c7d0caea655ba820a65cf4f",
+  "downloads": 0,
+  "approvedAt": "2026-12-25T22:17:17.645Z"
+}
