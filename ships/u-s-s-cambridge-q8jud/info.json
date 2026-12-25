@@ -1,0 +1,46 @@
+{
+  "name": "U.S.S. Cambridge",
+  "id": "u-s-s-cambridge-q8jud",
+  "submitter": "k_flynn",
+  "description": "Federation Fleet Carrier with two Federation Attack Shuttles on functional landing pads",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 535,
+  "score": 2.4,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 3
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "11563928b3f6f4a4cf0019826807c80c7ac4633c5d33fc5f069e514275e1792d",
+  "downloads": 0,
+  "approvedAt": "2026-12-25T22:15:34.572Z"
+}
