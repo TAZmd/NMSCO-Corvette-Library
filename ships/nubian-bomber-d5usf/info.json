@@ -1,0 +1,102 @@
+{
+  "name": "Nubian Bomber",
+  "id": "nubian-bomber-d5usf",
+  "submitter": "Edgerunner",
+  "description": "You will need an upgraded jetpack to reach landing bay. Use the ship holo cockpit behind the cockpit chair. for piloting.",
+  "patreonUrl": "",
+  "youtubeUrl": "https://www.youtube.com/watch?v=IKNiZ2Ilazo",
+  "objectCount": 1310,
+  "score": 8.6,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 0.5
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Exocraft Research Station",
+      "value": 1
+    },
+    {
+      "label": "Ship Research Station",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Autonomous Mining Unit",
+      "value": 1
+    },
+    {
+      "label": "Oxygen Harvester",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "d118fc594cf90be2feb1640ea0be5ed2df0d4e5a9332dbd11733a0ca9112bdd8",
+  "downloads": 0,
+  "approvedAt": "2026-12-25T15:15:46.088Z"
+}
