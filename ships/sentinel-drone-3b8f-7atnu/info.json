@@ -1,12 +1,12 @@
 {
-  "name": "Sentinel Drone 3b8f",
+  "name": "Sentinel Drone 3b8xf",
   "id": "sentinel-drone-3b8f-7atnu",
   "submitter": "Malaeus",
-  "description": "a fun giant sentinel. interior still needs some work. but its fun! ill upload some updates as i go.",
+  "description": "a fun giant sentinel. interior still needs some work. but its fun! ill upload some updates as i go. --EDIT: interior mostly done. fixed a bunch of stuff. hope you all enjoy :)",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 380,
-  "score": 7.1,
+  "objectCount": 668,
+  "score": 8.2,
   "utilities": [
     {
       "label": "Base Teleport Module",
@@ -23,6 +23,9 @@
     {
       "label": "Tractor Beam",
       "value": 1
+    },
+    {
+      "label": "1 Storage containers"
     },
     {
       "label": "Mission Radar",
@@ -47,9 +50,46 @@
     {
       "label": "Staff Builder",
       "value": 1
+    },
+    {
+      "label": "Holo-Arena Game Table",
+      "value": 1
+    },
+    {
+      "label": "Stellar Extractor Room",
+      "value": 1
+    },
+    {
+      "label": "Gas Harvester",
+      "value": 1
+    },
+    {
+      "label": "Oxygen Harvester",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    },
+    {
+      "label": "Livestock Unit",
+      "value": 1
+    },
+    {
+      "label": "Automated Feeder",
+      "value": 1
     }
   ],
   "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
     {
       "id": "B_TUR_D",
       "name": "Cyclotron Defence Cannon",
@@ -57,7 +97,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "0a43aca8cb1841a9b8b87372963312d33de515da4b9448e197765cd7bf1ce30f",
+  "sha256": "0696feae2f09595d93b63d2cf85d6f20719baede348f8928a150cb66b9023709",
   "downloads": 0,
-  "approvedAt": "2026-12-25T21:01:15.405Z"
+  "approvedAt": "2026-12-25T21:01:15.405Z",
+  "version": 2,
+  "updatedAt": "2026-12-26T17:21:58.815Z",
+  "updateNote": "improved interior. multiple ways in and out now. has most things jammed in it. fixed body panels and lighting. hope you like it :)"
 }
