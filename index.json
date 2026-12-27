@@ -19277,5 +19277,33 @@
     "downloads": 0,
     "approvedAt": "2026-12-27T16:29:33.670Z",
     "utilVersion": 9
+  },
+  {
+    "id": "exomech-br-27-e7tfj",
+    "name": "ExoMech BR-27",
+    "sha256": "e80a8b72ff8c4e4f0fb60c35c8d1afbd5b68c4ecca0e186728eeb6b253478a92",
+    "submitter": "Spiralled_Out",
+    "description": "Land on RIGHT forearm and look down into dome to access the cockpit. Enjoy!",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 2,
+    "objectCount": 228,
+    "score": 0,
+    "utilities": [],
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_G",
+        "name": "Dematerialisation Ray",
+        "n": 4
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-27T18:36:50.784Z",
+    "utilVersion": 9
   }
 ]
