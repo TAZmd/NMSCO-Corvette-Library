@@ -5,7 +5,7 @@
   "description": "",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 2528,
+  "objectCount": 2658,
   "score": 9.4,
   "utilities": [
     {
@@ -117,10 +117,22 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "d67cd3ad9983c75dfbf184f275a8faf3e2f2679edd1d2d88dd8a85be2085661c",
+  "sha256": "929060da6002f9f39bc5d23e20f56a57198373627711aab5dc591af6d9231ce5",
   "downloads": 0,
   "approvedAt": "2026-10-05T02:29:29.751Z",
-  "version": 5,
-  "updatedAt": "2026-11-26T07:11:42.039Z",
-  "updateNote": "Fixed issue ship height and power doors"
+  "version": 6,
+  "updatedAt": "2026-12-27T05:14:08.289Z",
+  "updateNote": "Name of ship was added and moved and added the tractor beams on top of ship",
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 2
+    }
+  ]
 }
