@@ -19033,5 +19033,98 @@
     "downloads": 7,
     "approvedAt": "2026-12-25T22:17:17.645Z",
     "utilVersion": 9
+  },
+  {
+    "id": "thanatos-fighter-m5ho2",
+    "name": "Thanatos Fighter",
+    "sha256": "2fc0cff409b7040f6a4568d44df17ad04aeb103bea42c18ad2614d53b964e438",
+    "submitter": "Deathtoll",
+    "description": "50% smaller than orginal Thanatos, this ship is packed with tech and has good maneuverability",
+    "patreonUrl": "",
+    "youtubeUrl": "https://youtu.be/weXL5E25VxU?si=kBrO8EgeOd7oo1fi",
+    "imageCount": 3,
+    "objectCount": 695,
+    "score": 6.4,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Staff Builder",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      },
+      {
+        "label": "Appearance Modifier",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 4
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-27T04:26:50.227Z",
+    "utilVersion": 9
   }
 ]
