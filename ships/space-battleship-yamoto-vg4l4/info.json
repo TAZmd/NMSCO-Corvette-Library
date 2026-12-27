@@ -1,0 +1,38 @@
+{
+  "name": "Space Battleship Yamoto",
+  "id": "space-battleship-yamoto-vg4l4",
+  "submitter": "k_flynn",
+  "description": "A ship from the classic anime series brought to live for No Man's Sky!",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 429,
+  "score": 0.8,
+  "utilities": [
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 7
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "90172001b9d485f87f73637edae7d9be2428023ca33743d57c995c81e402e855",
+  "downloads": 0,
+  "approvedAt": "2026-12-27T07:17:55.372Z"
+}
