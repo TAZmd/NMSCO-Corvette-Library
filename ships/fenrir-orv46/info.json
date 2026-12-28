@@ -5,7 +5,7 @@
   "description": "",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 476,
+  "objectCount": 517,
   "score": 7,
   "utilities": [
     {
@@ -81,7 +81,22 @@
     }
   ],
   "imageCount": 1,
-  "sha256": "abc3f9ae72ed9828a851b32ec06b91bc4159a67c56147043e750ff4a2569d988",
+  "sha256": "0052e71d5579b734116e49000a4150336d4f4a031cda8d57f91a856220397fa7",
   "downloads": 0,
-  "approvedAt": "2026-10-10T23:48:57.588Z"
+  "approvedAt": "2026-10-10T23:48:57.588Z",
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 4
+    }
+  ],
+  "version": 2,
+  "updatedAt": "2026-12-28T03:02:39.809Z",
+  "updateNote": "Added Ship's Name and color fix"
 }
