@@ -1,0 +1,122 @@
+{
+  "name": "Manta Beam VI",
+  "id": "manta-beam-vi-reqhy",
+  "submitter": "Malaeus",
+  "description": "fun little hauler. asymmetrical. hope you enjoy",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 452,
+  "score": 8.3,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "1 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
+      "label": "Signal Booster",
+      "value": 1
+    },
+    {
+      "label": "Stellar Extractor Room",
+      "value": 1
+    },
+    {
+      "label": "Autonomous Mining Unit",
+      "value": 1
+    },
+    {
+      "label": "Gas Harvester",
+      "value": 1
+    },
+    {
+      "label": "Oxygen Harvester",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Livestock Unit",
+      "value": 1
+    },
+    {
+      "label": "Automated Feeder",
+      "value": 1
+    },
+    {
+      "label": "Plant Tray",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_B",
+      "name": "Deadeye Cannon",
+      "n": 1
+    },
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 1
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 1
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "5fa0df78ab7fa8354a98a66e1ac588ae09e8d34a4e8a685f0d0be55523388072",
+  "downloads": 0,
+  "approvedAt": "2026-12-28T00:54:11.537Z"
+}
