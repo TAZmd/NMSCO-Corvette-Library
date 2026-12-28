@@ -1,0 +1,108 @@
+{
+  "name": "Razors Edge",
+  "id": "razors-edge-k38oi",
+  "submitter": "Lord Commander Bean",
+  "description": "",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 840,
+  "score": 8.5,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "Tractor Beam",
+      "value": 1
+    },
+    {
+      "label": "20 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Weapon Case",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    },
+    {
+      "label": "Weapon Rack",
+      "value": 1
+    },
+    {
+      "label": "Staff Builder",
+      "value": 1
+    },
+    {
+      "label": "Hazard Protection Unit",
+      "value": 1
+    },
+    {
+      "label": "Health Station",
+      "value": 1
+    },
+    {
+      "label": "Exosuit Research Station",
+      "value": 1
+    },
+    {
+      "label": "Multi-Tool Research Station",
+      "value": 1
+    },
+    {
+      "label": "Utopia Build Station",
+      "value": 1
+    },
+    {
+      "label": "Stellar Extractor Room",
+      "value": 1
+    },
+    {
+      "label": "Antimatter Reactor",
+      "value": 1
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "99f8712ec926f4e62ef044a66db1ffb1d685d6e90d83d6445eb172f6bff679c4",
+  "downloads": 0,
+  "approvedAt": "2026-12-28T00:55:19.304Z"
+}
