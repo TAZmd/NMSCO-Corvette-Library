@@ -20713,5 +20713,48 @@
     "downloads": 0,
     "approvedAt": "2026-12-29T21:26:07.588Z",
     "utilVersion": 9
+  },
+  {
+    "id": "rebel-blockade-runner-czpo4",
+    "name": "Rebel Blockade Runner",
+    "sha256": "40911790aa801fafcd28f9c7a41493224da5de9ae86b78e108b75141becf8b2e",
+    "submitter": "k_flynn",
+    "description": "Inspired by Star Wars, this is my version of the Rebel Blockade Runner!",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 178,
+    "score": 2.3,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "8 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 6
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-29T21:38:38.440Z",
+    "utilVersion": 9
   }
 ]
