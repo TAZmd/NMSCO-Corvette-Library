@@ -19701,13 +19701,13 @@
   {
     "id": "kia-galaxy-v-3-ox22p",
     "name": "Kia Galaxy V.3",
-    "sha256": "5feeb06f0890bc499482449978262335f894796ca21f99f0eac4713918673642",
+    "sha256": "4b0c159d8065d967863fb3d7c5c5c35f6a3525600b1beac8068b67bd0a07967b",
     "submitter": "Phantomdark30",
     "description": "A Upgrade of the V.2 ship this has everything including tractor beams",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 458,
+    "objectCount": 462,
     "score": 8.6,
     "utilities": [
       {
@@ -19814,11 +19814,16 @@
         "v": 2,
         "note": "Forgot Hydrophonics tray",
         "at": "2026-12-29T02:49:01.290Z"
+      },
+      {
+        "v": 3,
+        "note": "Missing wing",
+        "at": "2026-12-29T03:05:18.249Z"
       }
     ],
-    "version": 2,
+    "version": 3,
     "vFix": true,
-    "updatedAt": "2026-12-29T02:49:01.290Z",
-    "updateNote": "Forgot Hydrophonics tray"
+    "updatedAt": "2026-12-29T03:05:18.249Z",
+    "updateNote": "Missing wing"
   }
 ]
