@@ -105,10 +105,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "4b0c159d8065d967863fb3d7c5c5c35f6a3525600b1beac8068b67bd0a07967b",
+  "sha256": "f4727483910b86ed298052421ca3c9024029a2bd4ddbff4eb815c4dd5412ebc4",
   "downloads": 0,
   "approvedAt": "2026-12-29T02:32:50.369Z",
-  "version": 3,
-  "updatedAt": "2026-12-29T03:05:18.249Z",
-  "updateNote": "Missing wing"
+  "version": 4,
+  "updatedAt": "2026-12-29T03:24:01.256Z",
+  "updateNote": "fixed tractor beams"
 }
