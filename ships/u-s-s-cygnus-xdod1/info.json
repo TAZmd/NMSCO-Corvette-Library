@@ -1,0 +1,42 @@
+{
+  "name": "U.S.S. Cygnus",
+  "id": "u-s-s-cygnus-xdod1",
+  "submitter": "k_flynn",
+  "description": "From the 1979 movie, 'The Black Hole' - this is a huge ship (over 1000 pieces), but will easily land in Starr Bases and the Anomaly! Spartin interior contains one V.I.N.CENT as well!",
+  "patreonUrl": "",
+  "youtubeUrl": "",
+  "objectCount": 1011,
+  "score": 2.3,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Mission Radar",
+      "value": 1
+    },
+    {
+      "label": "Refiner",
+      "value": 1
+    },
+    {
+      "label": "Nutrition Unit",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_A",
+      "name": "Photon Cannon Array",
+      "n": 3
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "a1ef9bf4320f9ef7debd4449e1ff8231709c8bdd63973fbae2fcc0ae7c7ddb9e",
+  "downloads": 0,
+  "approvedAt": "2026-12-29T00:27:21.631Z"
+}
