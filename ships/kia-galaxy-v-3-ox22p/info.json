@@ -5,7 +5,7 @@
   "description": "A Upgrade of the V.2 ship this has everything including tractor beams",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 458,
+  "objectCount": 462,
   "score": 8.6,
   "utilities": [
     {
@@ -105,10 +105,10 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "5feeb06f0890bc499482449978262335f894796ca21f99f0eac4713918673642",
+  "sha256": "4b0c159d8065d967863fb3d7c5c5c35f6a3525600b1beac8068b67bd0a07967b",
   "downloads": 0,
   "approvedAt": "2026-12-29T02:32:50.369Z",
-  "version": 2,
-  "updatedAt": "2026-12-29T02:49:01.290Z",
-  "updateNote": "Forgot Hydrophonics tray"
+  "version": 3,
+  "updatedAt": "2026-12-29T03:05:18.249Z",
+  "updateNote": "Missing wing"
 }
