@@ -19701,7 +19701,7 @@
   {
     "id": "kia-galaxy-v-3-ox22p",
     "name": "Kia Galaxy V.3",
-    "sha256": "8b9b85306598ea15f65abb70373eeb9fcf0992f49b35e6e57b71c010e158576d",
+    "sha256": "5feeb06f0890bc499482449978262335f894796ca21f99f0eac4713918673642",
     "submitter": "Phantomdark30",
     "description": "A Upgrade of the V.2 ship this has everything including tractor beams",
     "patreonUrl": "",
@@ -19808,6 +19808,17 @@
     ],
     "downloads": 0,
     "approvedAt": "2026-12-29T02:32:50.369Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Forgot Hydrophonics tray",
+        "at": "2026-12-29T02:49:01.290Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2026-12-29T02:49:01.290Z",
+    "updateNote": "Forgot Hydrophonics tray"
   }
 ]
