@@ -2124,11 +2124,11 @@ async function addBan(env, key, label, reason, strikes) {
   await env.DELETE_CODES.put(key, JSON.stringify({ label, reason, at: new Date().toISOString(), strikes: strikes || [] }));
 }
 
-async function saveSubmissionOwner(slug, ipKey, userKey, label, env, discordId, discordName, verified) {
+async function saveSubmissionOwner(slug, ipKey, userKey, label, env, discordId, discordName, verified, before) {
   if (!env.DELETE_CODES || (!ipKey && !userKey && !discordId)) return;
   await env.DELETE_CODES.put(
     `sub:${slug}`,
-    JSON.stringify({ ipKey: ipKey || null, userKey: userKey || null, label, discordId: discordId || null, discordName: discordName || null, verified: verified === true })
+    JSON.stringify({ ipKey: ipKey || null, userKey: userKey || null, label, discordId: discordId || null, discordName: discordName || null, verified: verified === true, ...(before ? { before } : {}) })
   );
 }
 
@@ -3325,13 +3325,67 @@ async function otherDiscordAccounts(env, owner) {
   return [...found.entries()].map(([id, name]) => ({ id, name }));
 }
 
+const BEFORE_PLACES = { nma: "Service Bot (NMA)", charon: "Charon", other: "Other" };
+
+// Where the uploader says the ship was shared before. Only for the moderators: it is kept with the
+// submitter data and never goes to GitHub. An app that does not ask this sends nothing (null).
+function readBefore(form) {
+  if (!form.has("beforePlaces")) return null;
+  const given = (form.get("beforePlaces") || "").toString().toLowerCase().split(",").map((x) => x.trim());
+  const places = Object.keys(BEFORE_PLACES).filter((k) => given.includes(k));
+  let url = "";
+  try {
+    const u = new URL((form.get("beforeUrl") || "").toString().trim());
+    if ((u.protocol === "https:" || u.protocol === "http:") && !u.username && !u.password && u.hostname.includes(".") && u.href.length <= 500) {
+      url = u.href.replace(/[<>`|*\s]/g, encodeURIComponent);
+    }
+  } catch (e) {}
+  return { places, url: places.length ? url : "" };
+}
+
+// The real Discord names of an uploader. A mention in an embed shows only a number to people whose
+// Discord app does not know this account.
+async function uploaderAccount(env, discordId, savedName) {
+  const m = await fetchGuildMember(env, discordId);
+  let user = m.member && m.member.user;
+  if (!user) {
+    try {
+      const resp = await discordApi(`/users/${discordId}`, env, { method: "GET" });
+      if (resp.ok) user = await resp.json();
+    } catch (e) {}
+  }
+  const plain = (t) => String(t).replace(/([\\*_~`|>\[\]()#])/g, "\\$1").slice(0, 80);
+  const day = (ms) => `<t:${Math.floor(ms / 1000)}:d>`;
+  const lines = [];
+  if (user && user.username) lines.push(`Username: \`${user.username}\``);
+  const shown = (user && user.global_name) || savedName;
+  if (shown) lines.push(`Display name: ${plain(shown)}`);
+  if (m.member && m.member.nick) lines.push(`Name in our server: ${plain(m.member.nick)}`);
+  lines.push(`ID: \`${discordId}\``);
+  lines.push(`Account made: ${day(Number((BigInt(discordId) >> 22n) + 1420070400000n))}`);
+  if (m.member && m.member.joined_at) lines.push(`Joined our server: ${day(Date.parse(m.member.joined_at))}`);
+  if (m.ok && !m.member) lines.push("**Not in our server any more**");
+  lines.push(`[Open the Discord profile](https://discord.com/users/${discordId})`);
+  return { text: lines.join("\n").slice(0, 1000), username: (user && user.username) || "" };
+}
+
 async function approvalExtraFields(slug, env, check, imageCount) {
   const fields = [];
   try {
     const owner = await getSubmissionOwner(slug, env);
     const key = owner ? owner.userKey || owner.ipKey : null;
     if (owner && owner.discordId) {
-      fields.push({ name: "Discord user", value: `<@${owner.discordId}> (${owner.discordName || "unknown"})`, inline: true });
+      const account = await uploaderAccount(env, owner.discordId, owner.discordName);
+      fields.push({ name: "Discord account", value: account.text, inline: false });
+      fields.push({ name: "Check the owner", value: `Paste this in the search bar of another Discord server: \`from:${account.username || owner.discordId}\``, inline: false });
+    }
+    if (owner && owner.before) {
+      const places = (owner.before.places || []).map((k) => BEFORE_PLACES[k]).filter(Boolean);
+      fields.push({
+        name: "Uploaded somewhere else before?",
+        value: places.length ? `${places.join(", ")}\n${owner.before.url ? `<${owner.before.url}>` : "No link given"}` : "Nothing filled in",
+        inline: false
+      });
     }
     if (owner && env.DB) {
       try {
@@ -3404,7 +3458,7 @@ async function handlePendingImage(url, env) {
   return res;
 }
 
-async function stageSubmission({ name, submitter, description, patreonUrl, youtubeUrl, shipBytes, imageBufs, ipKey, userKey, discordId, discordName, verified }, env) {
+async function stageSubmission({ name, submitter, description, patreonUrl, youtubeUrl, shipBytes, imageBufs, ipKey, userKey, discordId, discordName, verified, before }, env) {
   if ((await pendingCount(env)) >= MAX_PENDING_ITEMS) {
     return { ok: false, error: "the waiting list is full, please try again later" };
   }
@@ -3437,7 +3491,7 @@ async function stageSubmission({ name, submitter, description, patreonUrl, youtu
     k: check.slice(0, 220)
   });
 
-  await saveSubmissionOwner(slug, ipKey, userKey, `${name} by ${submitter || "unknown"}`, env, discordId, discordName, verified);
+  await saveSubmissionOwner(slug, ipKey, userKey, `${name} by ${submitter || "unknown"}`, env, discordId, discordName, verified, before);
   await uploaderBump(env, discordId ? userBanKey(discordId) : userKey || ipKey, "submitted", `${name} by ${submitter || "unknown"}`);
 
   return { ok: true, slug, meta, check };
@@ -4119,7 +4173,7 @@ async function handleAppUpload(request, env, ctx) {
 
     const shipBytes = new Uint8Array(await shipFile.arrayBuffer());
     const staged = await stageSubmission(
-      { name, submitter: builder, description, patreonUrl: linkCheck.patreonUrl, youtubeUrl: linkCheck.youtubeUrl, shipBytes, imageBufs, ipKey, userKey: idKey, discordId, discordName, verified },
+      { name, submitter: builder, description, patreonUrl: linkCheck.patreonUrl, youtubeUrl: linkCheck.youtubeUrl, shipBytes, imageBufs, ipKey, userKey: idKey, discordId, discordName, verified, before: readBefore(form) },
       env
     );
     if (!staged.ok) return refuse(400, `Could not accept this ship file: ${staged.error}.`);
@@ -5323,7 +5377,7 @@ async function handleAppBatchUpload(request, env, ctx) {
 
     const shipBytes = new Uint8Array(await shipFile.arrayBuffer());
     const staged = await stageSubmission(
-      { name, submitter: builder, description, patreonUrl: linkCheck.patreonUrl, youtubeUrl: linkCheck.youtubeUrl, shipBytes, imageBufs, ipKey, userKey: idKey, discordId, discordName, verified },
+      { name, submitter: builder, description, patreonUrl: linkCheck.patreonUrl, youtubeUrl: linkCheck.youtubeUrl, shipBytes, imageBufs, ipKey, userKey: idKey, discordId, discordName, verified, before: readBefore(form) },
       env
     );
     if (!staged.ok) return refuse(400, `Could not accept this ship file: ${staged.error}.`);
@@ -5803,7 +5857,7 @@ async function handleDownloadRequest(request, env, ctx) {
       const wait = Math.max(30, Math.ceil((tempo.oldest + DL_TEMPO_WINDOW_MS - Date.now()) / 1000));
       if (await firstAlert(`dltempo/${ipHash}`)) {
         await rememberIp(env, callerIp, ipBan);
-        const who = dlUser ? `<@${dlUser}>` : `app installation ${code}`;
+        const who = dlUser ? await describeKey(env, userBanKey(dlUser)) : `app installation ${code}`;
         await notifyDownloadAbuse(env, `Download tempo: one connection asked for more than ${DL_TEMPO_LIMIT} downloads in 10 minutes (${who}). Paused for ${Math.ceil(wait / 60)} minutes.${ipHint(ipBan)}`, dlBan);
       }
       return json({ allowed: false, banned: false, seconds: wait, reason: "tempo" });
@@ -5829,7 +5883,7 @@ async function handleDownloadRequest(request, env, ctx) {
     if (issued > TICKET_IP_LIMIT_PER_HOUR) {
       if (await firstAlert(`dlip/${ipHash}`)) {
         await rememberIp(env, callerIp, ipBan);
-        const dlPerson = dlUser ? `<@${dlUser}>` : (await describeKey(env, `ban:id:${idHash}`)) || `app installation ${code}`;
+        const dlPerson = dlUser ? await describeKey(env, userBanKey(dlUser)) : (await describeKey(env, `ban:id:${idHash}`)) || `app installation ${code}`;
         await notifyDownloadAbuse(env, `Download spam: more than ${TICKET_IP_LIMIT_PER_HOUR} downloads in 1 hour from one connection (${dlPerson}). Blocked for 10 minutes.${ipHint(ipBan)}`, dlBan);
         console.log(JSON.stringify({ event: "download-spam", ip: callerIp, code }));
       }
@@ -5860,9 +5914,10 @@ async function handleDownloadRequest(request, env, ctx) {
         const alertKey = hitUser ? dlUser : ipHash;
         if (await firstAlert(`dlday/${alertKey}`, 86400000)) {
           await rememberIp(env, callerIp, ipBan);
+          const person = dlUser ? await describeKey(env, userBanKey(dlUser)) : "";
           const text = hitUser
-            ? `Daily limit reached: <@${dlUser}> used ${usedUser} of ${DL_DAY_LIMIT_USER} downloads today.`
-            : `Daily limit reached: one connection used ${usedIp} of ${limitIp} downloads today (${dlUser ? `logged in as <@${dlUser}>` : "not logged in"}).`;
+            ? `Daily limit reached: ${person} used ${usedUser} of ${DL_DAY_LIMIT_USER} downloads today.`
+            : `Daily limit reached: one connection used ${usedIp} of ${limitIp} downloads today (${dlUser ? `logged in as ${person}` : "not logged in"}).`;
           await notifyDownloadAbuse(env, `${text}${ipHint(ipBan)}`, dlBan);
         }
         return json({
@@ -6106,7 +6161,7 @@ async function takeOffline(id, who, env, purgeAtMs) {
   const fields = [
     { name: "Builder", value: entry.submitter || "unknown", inline: true },
     { name: "Ship ID", value: `\`${id}\``, inline: true },
-    ...(owner && owner.discordId ? [{ name: "Discord user", value: `<@${owner.discordId}>`, inline: true }] : []),
+    ...(owner && owner.discordId ? [{ name: "Discord user", value: `<@${owner.discordId}>${owner.discordName ? ` (${owner.discordName})` : ""}`, inline: true }] : []),
     { name: "Installation", value: key ? `${installCode(key)} (${owner.userKey ? "app" : "guest connection"})` : "unknown (older upload)", inline: true },
     { name: purgeAtMs ? "Removed by" : "Taken offline by", value: who, inline: true }
   ];
@@ -6352,7 +6407,7 @@ async function runUpdate(env, clicker, shipId, att, newNameRaw, extra = {}) {
     k: check.slice(0, 220)
   });
   const dname = clicker.global_name || clicker.username || "unknown";
-  await saveSubmissionOwner(slug, extra.ipKey || null, extra.userKey || null, `${entry.name} (${hasFile ? "update v" + version : "edit"})`, env, clicker.id, dname, access.verified);
+  await saveSubmissionOwner(slug, extra.ipKey || null, extra.userKey || null, `${entry.name} (${hasFile ? "update v" + version : "edit"})`, env, clicker.id, dname, access.verified, owner.before);
   await uploaderBump(env, userBanKey(clicker.id), "submitted", label);
   await env.DELETE_CODES.put(`upd:${shipId}`, slug, { expirationTtl: 14 * 86400 });
 
