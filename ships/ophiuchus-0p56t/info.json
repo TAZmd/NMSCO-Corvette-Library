@@ -5,7 +5,7 @@
   "description": "",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 505,
+  "objectCount": 504,
   "score": 8.9,
   "utilities": [
     {
@@ -101,10 +101,22 @@
     }
   ],
   "imageCount": 3,
-  "sha256": "4b767b718252df1d28a092a8bafb5092c7f30a393722f0f56d2e7aa6c72b5e4c",
+  "sha256": "0070338816228877efb34c8512d467dab873cc1040ed3846acee53bf702f175d",
   "downloads": 0,
   "approvedAt": "2026-11-21T14:14:29.726Z",
-  "version": 2,
-  "updatedAt": "2026-11-25T15:36:52.098Z",
-  "updateNote": "Added landing gear and the ship's name was added on the back of the ship shown in the pic"
+  "version": 3,
+  "updatedAt": "2026-12-30T14:10:54.471Z",
+  "updateNote": "the windows was too low i fixed it",
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 1
+    }
+  ]
 }
