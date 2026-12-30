@@ -20772,5 +20772,86 @@
     "downloads": 0,
     "approvedAt": "2026-12-29T21:38:38.440Z",
     "utilVersion": 9
+  },
+  {
+    "id": "telonio-owoku",
+    "name": "TELONIO",
+    "sha256": "1ce51b005afea5a6694a0a152fccde1201973b8ef160d4c0e7cbd9562fd1ba29",
+    "submitter": "Deathtoll",
+    "description": "Straight forward great fighter",
+    "patreonUrl": "",
+    "youtubeUrl": "https://youtu.be/xG8Ob1P6uqA?si=jbUEDUZ4e2At_bZu",
+    "imageCount": 3,
+    "objectCount": 141,
+    "score": 5.9,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "Galactic Trade Terminal",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Mission Radar",
+        "value": 1
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Appearance Modifier",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_E",
+        "name": "Infra-Knife Platform",
+        "n": 3
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-30T02:20:31.157Z",
+    "utilVersion": 9
   }
 ]
