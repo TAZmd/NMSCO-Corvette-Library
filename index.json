@@ -21309,5 +21309,110 @@
     "downloads": 0,
     "approvedAt": "2026-12-30T19:52:48.755Z",
     "utilVersion": 9
+  },
+  {
+    "id": "utopia-s-new-hope-oitjz",
+    "name": "Utopia's New Hope",
+    "sha256": "24fc3a6919c05df691bf1616981c33c34600a8fbb7a35256dacaf1e0aa9a7cd7",
+    "submitter": "KingSquatch90",
+    "description": "Click on the back of the seat and Go, OH and uh......ZOOM OUT! your camera that is lol",
+    "patreonUrl": "",
+    "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy/video/7725209430794456333?is_from_webapp=1&sender_device=pc",
+    "imageCount": 3,
+    "objectCount": 952,
+    "score": 5.4,
+    "utilities": [
+      {
+        "label": "Base Teleport Module",
+        "value": 1
+      },
+      {
+        "label": "Scanner Room",
+        "value": 1
+      },
+      {
+        "label": "10 Storage containers"
+      },
+      {
+        "label": "Refiner",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Case",
+        "value": 1
+      },
+      {
+        "label": "Nutrition Unit",
+        "value": 0.5
+      },
+      {
+        "label": "Weapon Rack",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
+        "value": 1
+      },
+      {
+        "label": "Exosuit Research Station",
+        "value": 1
+      },
+      {
+        "label": "Multi-Tool Research Station",
+        "value": 1
+      },
+      {
+        "label": "Utopia Build Station",
+        "value": 1
+      },
+      {
+        "label": "Stellar Extractor Room",
+        "value": 1
+      },
+      {
+        "label": "Autonomous Mining Unit",
+        "value": 1
+      },
+      {
+        "label": "Gas Harvester",
+        "value": 1
+      },
+      {
+        "label": "Appearance Modifier",
+        "value": 1
+      },
+      {
+        "label": "Fishpond",
+        "value": 1
+      }
+    ],
+    "turrets": [
+      {
+        "id": "B_TUR_B",
+        "name": "Deadeye Cannon",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_DECO_I",
+        "name": "Torpedo Launcher",
+        "n": 2
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-30T21:37:31.539Z",
+    "utilVersion": 9
   }
 ]
