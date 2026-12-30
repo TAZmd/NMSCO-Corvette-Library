@@ -1,0 +1,42 @@
+{
+  "name": "ASTER",
+  "id": "aster-zccnt",
+  "submitter": "Deathtoll",
+  "description": "ASTER Greek for star, 10 storage, teleport, scanner, teleport up/down from a planet very fast and agile",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/KE93FfYzQ5A?si=9tARnlFa0ySMNulz",
+  "objectCount": 54,
+  "score": 4.8,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "Galactic Trade Terminal",
+      "value": 1
+    },
+    {
+      "label": "10 Storage containers"
+    },
+    {
+      "label": "Appearance Modifier",
+      "value": 1
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 4
+    }
+  ],
+  "imageCount": 2,
+  "sha256": "a13ea9385d740a5eaac48b25b90c2d85694d87ab66c37ae61bb1c85c4aee38c2",
+  "downloads": 0,
+  "approvedAt": "2026-12-30T05:29:36.246Z"
+}
