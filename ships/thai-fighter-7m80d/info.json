@@ -1,0 +1,44 @@
+{
+  "name": "Thai Fighter",
+  "id": "thai-fighter-7m80d",
+  "submitter": "Deathtoll",
+  "description": "enter small cockpit on top, only room for two storages, has scanner, and telelport, you can teleport up/down from a planet",
+  "patreonUrl": "",
+  "youtubeUrl": "https://youtu.be/bvu-22Eo_XQ?si=r_3Z-mY1udG_D01q",
+  "objectCount": 330,
+  "score": 3.2,
+  "utilities": [
+    {
+      "label": "Base Teleport Module",
+      "value": 1
+    },
+    {
+      "label": "Scanner Room",
+      "value": 1
+    },
+    {
+      "label": "2 Storage containers"
+    }
+  ],
+  "turrets": [
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_E",
+      "name": "Infra-Knife Platform",
+      "n": 3
+    },
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 2
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "db84f2869e4db12ebae94b21487252ee89952fa8ef8432a5fbc1206f0c6091f7",
+  "downloads": 0,
+  "approvedAt": "2026-12-30T04:27:00.509Z"
+}
