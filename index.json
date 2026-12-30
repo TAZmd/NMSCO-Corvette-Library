@@ -11898,13 +11898,13 @@
   {
     "id": "ophiuchus-0p56t",
     "name": "Ophiuchus",
-    "sha256": "4b767b718252df1d28a092a8bafb5092c7f30a393722f0f56d2e7aa6c72b5e4c",
+    "sha256": "0070338816228877efb34c8512d467dab873cc1040ed3846acee53bf702f175d",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 505,
+    "objectCount": 504,
     "score": 8.9,
     "utilities": [
       {
@@ -12002,10 +12002,10 @@
     "downloads": 45,
     "approvedAt": "2026-11-21T14:14:29.726Z",
     "utilVersion": 9,
-    "version": 2,
+    "version": 3,
     "vFix": true,
-    "updatedAt": "2026-11-25T15:36:52.098Z",
-    "updateNote": "Added landing gear and the ship's name was added on the back of the ship shown in the pic",
+    "updatedAt": "2026-12-30T14:10:54.471Z",
+    "updateNote": "the windows was too low i fixed it",
     "turrets": [
       {
         "id": "B_TUR_C",
@@ -12016,6 +12016,18 @@
         "id": "B_TUR_E",
         "name": "Infra-Knife Platform",
         "n": 1
+      }
+    ],
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Added landing gear and the ship's name was added on the back of the ship shown in the pic",
+        "at": "2026-11-25T15:36:52.098Z"
+      },
+      {
+        "v": 3,
+        "note": "the windows was too low i fixed it",
+        "at": "2026-12-30T14:10:54.471Z"
       }
     ]
   },
