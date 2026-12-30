@@ -1,0 +1,22 @@
+{
+  "name": "A.C.M.E. Rocket",
+  "id": "a-c-m-e-rocket-7b2nd",
+  "submitter": "KingSquatch90",
+  "description": "Jump on the back left Wing and look at the controls and you are on your way to riding with Wiley Coyote on his chase of The Roadrunner!",
+  "patreonUrl": "",
+  "youtubeUrl": "https://www.tiktok.com/@thesasquatcharmy/video/7725185976129096974?is_from_webapp=1&sender_device=pc",
+  "objectCount": 788,
+  "score": 0,
+  "utilities": [],
+  "turrets": [
+    {
+      "id": "B_DECO_I",
+      "name": "Torpedo Launcher",
+      "n": 1
+    }
+  ],
+  "imageCount": 3,
+  "sha256": "616104aa36b92daa632adbac1fda0d28fe3eccbd2a0d927d1dbd2118beb4096f",
+  "downloads": 0,
+  "approvedAt": "2026-12-30T19:52:48.755Z"
+}
