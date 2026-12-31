@@ -21657,5 +21657,33 @@
     "downloads": 2,
     "approvedAt": "2026-12-31T12:32:44.268Z",
     "utilVersion": 9
+  },
+  {
+    "id": "pod-z-pod-racer-zf9jp",
+    "name": "Pod Z - Pod Racer",
+    "sha256": "a00060bccca0ad3a433101c164f86f32a2c15e2cddba6b3ba9a32aeb2248fde0",
+    "submitter": "MiLf&CoOkIeS",
+    "description": "This is the first Upload. There will be upgrades coming soon. TO ENTER THE COCKPIT, JUMP ON THE FRONT LEFT THRUSTER AND LOOK TOWARD THE CENTER.",
+    "patreonUrl": "",
+    "youtubeUrl": "",
+    "imageCount": 3,
+    "objectCount": 293,
+    "score": 0,
+    "utilities": [],
+    "turrets": [
+      {
+        "id": "B_TUR_C",
+        "name": "Phase Beam Array",
+        "n": 2
+      },
+      {
+        "id": "B_TUR_D",
+        "name": "Cyclotron Defence Cannon",
+        "n": 1
+      }
+    ],
+    "downloads": 0,
+    "approvedAt": "2026-12-31T20:49:45.513Z",
+    "utilVersion": 9
   }
 ]
