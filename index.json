@@ -19225,14 +19225,14 @@
   {
     "id": "ssd-07-core-2q8iv",
     "name": "SSD-07//CORE",
-    "sha256": "dc8710424b7dfd29d4c12139aa23e69602b3093fd06671ef1c90f5c175b976c0",
+    "sha256": "5049cc7d66a08a714ed50438091401bd3ef38bcb84fdc4bb6340b1e6eed2ebf7",
     "submitter": "Malaeus",
     "description": "i liked my giant sentinel drone... so i made a tiny tiny one too. this one has finished wings...but it added a few hundred extra parts :(",
     "patreonUrl": "",
     "youtubeUrl": "",
-    "imageCount": 1,
-    "objectCount": 876,
-    "score": 8,
+    "imageCount": 3,
+    "objectCount": 837,
+    "score": 9.7,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -19278,6 +19278,38 @@
         "value": 1
       },
       {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
+        "value": 1
+      },
+      {
+        "label": "Exocraft Research Station",
+        "value": 1
+      },
+      {
+        "label": "Ship Research Station",
+        "value": 1
+      },
+      {
+        "label": "Exosuit Research Station",
+        "value": 1
+      },
+      {
+        "label": "Multi-Tool Research Station",
+        "value": 1
+      },
+      {
+        "label": "Utopia Build Station",
+        "value": 1
+      },
+      {
         "label": "Stellar Extractor Room",
         "value": 1
       },
@@ -19298,11 +19330,19 @@
         "value": 1
       },
       {
+        "label": "Appearance Modifier",
+        "value": 1
+      },
+      {
         "label": "Livestock Unit",
         "value": 1
       },
       {
         "label": "Automated Feeder",
+        "value": 1
+      },
+      {
+        "label": "Fishpond",
         "value": 1
       }
     ],
@@ -19320,7 +19360,18 @@
     ],
     "downloads": 8,
     "approvedAt": "2026-12-27T16:29:33.670Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "total interior overhaul. some fixes on the outside and new decals.",
+        "at": "2027-01-01T01:20:16.175Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2027-01-01T01:20:16.175Z",
+    "updateNote": "total interior overhaul. some fixes on the outside and new decals."
   },
   {
     "id": "exomech-br-27-e7tfj",
