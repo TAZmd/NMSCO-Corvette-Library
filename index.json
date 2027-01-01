@@ -10532,13 +10532,13 @@
   {
     "id": "nephilim-49alz",
     "name": "Nephilim",
-    "sha256": "3b20348e07492244a20c99230621fd20e35b3c9439fd8f9e3df6424d2b0f0ed4",
+    "sha256": "1b0e481f5a523e917ba1b359bcb4d74ed317e471f077485626aabefd242477be",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 1,
-    "objectCount": 667,
+    "objectCount": 669,
     "score": 8.2,
     "utilities": [
       {
@@ -10623,7 +10623,18 @@
         "name": "Cyclotron Defence Cannon",
         "n": 1
       }
-    ]
+    ],
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Fixed issue with power door",
+        "at": "2027-01-01T21:25:18.078Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2027-01-01T21:25:18.078Z",
+    "updateNote": "Fixed issue with power door"
   },
   {
     "id": "regulus-o689p",
