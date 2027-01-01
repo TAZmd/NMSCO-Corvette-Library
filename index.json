@@ -21418,14 +21418,14 @@
   {
     "id": "syndicated-broadcaster-hvyhl",
     "name": "Syndicated Broadcaster",
-    "sha256": "4734a58b169cd490423c6f60bca6c7960ddea95e49075215f41e97d5905dba80",
+    "sha256": "d3f01c723e0a169cdf0b8120855e4e6713e856a90e8471731351e07a3cc446c5",
     "submitter": "Malaeus",
-    "description": "Fun little TV ship. have a look around. i hid most things behind the walls XD theres even a fish pond",
+    "description": "Fun little CRT TV ship. have a look around. i hid most things behind the walls XD theres even a fish pond",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 386,
-    "score": 8.6,
+    "objectCount": 424,
+    "score": 9.6,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -21444,7 +21444,7 @@
         "value": 1
       },
       {
-        "label": "1 Storage containers"
+        "label": "2 Storage containers"
       },
       {
         "label": "Mission Radar",
@@ -21468,6 +21468,18 @@
       },
       {
         "label": "Staff Builder",
+        "value": 1
+      },
+      {
+        "label": "Hazard Protection Unit",
+        "value": 1
+      },
+      {
+        "label": "Health Station",
+        "value": 1
+      },
+      {
+        "label": "Signal Booster",
         "value": 1
       },
       {
@@ -21503,6 +21515,22 @@
         "value": 1
       },
       {
+        "label": "Antimatter Reactor",
+        "value": 1
+      },
+      {
+        "label": "Appearance Modifier",
+        "value": 1
+      },
+      {
+        "label": "Livestock Unit",
+        "value": 1
+      },
+      {
+        "label": "Automated Feeder",
+        "value": 1
+      },
+      {
         "label": "Fishpond",
         "value": 1
       }
@@ -21511,22 +21539,33 @@
       {
         "id": "B_TUR_A",
         "name": "Photon Cannon Array",
-        "n": 1
+        "n": 2
       },
       {
         "id": "B_TUR_C",
         "name": "Phase Beam Array",
-        "n": 1
+        "n": 2
       },
       {
         "id": "B_TUR_E",
         "name": "Infra-Knife Platform",
-        "n": 1
+        "n": 2
       }
     ],
     "downloads": 2,
     "approvedAt": "2026-12-31T00:47:48.439Z",
-    "utilVersion": 9
+    "utilVersion": 9,
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "added almost everything that was missing. all neatly hidden behind walls or under the floor. spaced out for easy access. you can see through the \"screen\" enjoy",
+        "at": "2027-01-01T01:02:24.114Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2027-01-01T01:02:24.114Z",
+    "updateNote": "added almost everything that was missing. all neatly hidden behind walls or under the floor. spaced out for easy access. you can see through the \"screen\" enjoy"
   },
   {
     "id": "celestial-interceptor-rl0ub",
