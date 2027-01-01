@@ -14952,22 +14952,22 @@
   },
   {
     "id": "hcf05-cobalt-kyh94",
-    "name": "HCF05 Cobalt",
-    "sha256": "2375c9da58037832f9b4bb7df92ef8043c65dcdaa392e7f6e976f374ce4d3ab1",
+    "name": "HCF-09//Cobalt",
+    "sha256": "d3699d26e4ab9a475ef14ccb743c3342ff6517794c9c49303d0e3082883aba45",
     "submitter": "Malaeus",
     "description": "cockpit is upstairs. no habs. deck on the side. salvage goes in the tube. mostly for show but works great too!",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 569,
-    "score": 5.4,
+    "objectCount": 748,
+    "score": 6.9,
     "utilities": [
       {
-        "label": "Base Teleport Module",
+        "label": "Scanner Room",
         "value": 1
       },
       {
-        "label": "Scanner Room",
+        "label": "Galactic Trade Terminal",
         "value": 1
       },
       {
@@ -14994,7 +14994,51 @@
         "value": 1
       },
       {
+        "label": "Staff Builder",
+        "value": 1
+      },
+      {
+        "label": "Holo-Arena Game Table",
+        "value": 1
+      },
+      {
+        "label": "Exosuit Research Station",
+        "value": 1
+      },
+      {
+        "label": "Multi-Tool Research Station",
+        "value": 1
+      },
+      {
+        "label": "Utopia Build Station",
+        "value": 1
+      },
+      {
         "label": "Stellar Extractor Room",
+        "value": 1
+      },
+      {
+        "label": "Autonomous Mining Unit",
+        "value": 1
+      },
+      {
+        "label": "Gas Harvester",
+        "value": 1
+      },
+      {
+        "label": "Oxygen Harvester",
+        "value": 1
+      },
+      {
+        "label": "Antimatter Reactor",
+        "value": 1
+      },
+      {
+        "label": "Appearance Modifier",
+        "value": 1
+      },
+      {
+        "label": "Fishpond",
         "value": 1
       }
     ],
@@ -15011,13 +15055,19 @@
         "id": "B_TUR_C",
         "name": "Phase Beam Array",
         "n": 6
-      },
-      {
-        "id": "B_DECO_I",
-        "name": "Torpedo Launcher",
-        "n": 1
       }
-    ]
+    ],
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "finished the interior and repositioned the tractor beam tubes. fun giant heavy cargo hauler.",
+        "at": "2027-01-01T20:19:06.740Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2027-01-01T20:19:06.740Z",
+    "updateNote": "finished the interior and repositioned the tractor beam tubes. fun giant heavy cargo hauler."
   },
   {
     "id": "who-s-laughin-now-4c8o4",
