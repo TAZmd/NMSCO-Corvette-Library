@@ -18887,15 +18887,15 @@
   },
   {
     "id": "sentinel-drone-3b8f-7atnu",
-    "name": "Sentinel Drone 3b8xf",
-    "sha256": "0696feae2f09595d93b63d2cf85d6f20719baede348f8928a150cb66b9023709",
+    "name": "Sentry Omega-6F",
+    "sha256": "62b6fa5b0ce3e2a766369fc64ec63f998c77178af8c8132c3a7b7ec96eb5be10",
     "submitter": "Malaeus",
     "description": "a fun giant sentinel. interior still needs some work. but its fun! ill upload some updates as i go. --EDIT: interior mostly done. fixed a bunch of stuff. hope you all enjoy :)",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 3,
-    "objectCount": 668,
-    "score": 8.2,
+    "objectCount": 997,
+    "score": 9.4,
     "utilities": [
       {
         "label": "Base Teleport Module",
@@ -18914,7 +18914,7 @@
         "value": 1
       },
       {
-        "label": "1 Storage containers"
+        "label": "2 Storage containers"
       },
       {
         "label": "Mission Radar",
@@ -18941,11 +18941,39 @@
         "value": 1
       },
       {
+        "label": "Signal Booster",
+        "value": 1
+      },
+      {
         "label": "Holo-Arena Game Table",
         "value": 1
       },
       {
+        "label": "Exocraft Research Station",
+        "value": 1
+      },
+      {
+        "label": "Ship Research Station",
+        "value": 1
+      },
+      {
+        "label": "Exosuit Research Station",
+        "value": 1
+      },
+      {
+        "label": "Multi-Tool Research Station",
+        "value": 1
+      },
+      {
+        "label": "Utopia Build Station",
+        "value": 1
+      },
+      {
         "label": "Stellar Extractor Room",
+        "value": 1
+      },
+      {
+        "label": "Autonomous Mining Unit",
         "value": 1
       },
       {
@@ -18954,10 +18982,6 @@
       },
       {
         "label": "Oxygen Harvester",
-        "value": 1
-      },
-      {
-        "label": "Antimatter Reactor",
         "value": 1
       },
       {
@@ -18970,6 +18994,10 @@
       },
       {
         "label": "Automated Feeder",
+        "value": 1
+      },
+      {
+        "label": "Fishpond",
         "value": 1
       }
     ],
@@ -18993,12 +19021,17 @@
         "v": 2,
         "note": "improved interior. multiple ways in and out now. has most things jammed in it. fixed body panels and lighting. hope you like it :)",
         "at": "2026-12-26T17:21:58.815Z"
+      },
+      {
+        "v": 3,
+        "note": "updated version has the finished wings. and a total interior overhaul. look for hidden ladders at the front for easy exit.",
+        "at": "2027-01-01T01:21:40.196Z"
       }
     ],
-    "version": 2,
+    "version": 3,
     "vFix": true,
-    "updatedAt": "2026-12-26T17:21:58.815Z",
-    "updateNote": "improved interior. multiple ways in and out now. has most things jammed in it. fixed body panels and lighting. hope you like it :)"
+    "updatedAt": "2027-01-01T01:21:40.196Z",
+    "updateNote": "updated version has the finished wings. and a total interior overhaul. look for hidden ladders at the front for easy exit."
   },
   {
     "id": "u-s-s-cambridge-q8jud",
