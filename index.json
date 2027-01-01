@@ -7413,13 +7413,13 @@
   {
     "id": "boraes-1fuub",
     "name": "Boraes",
-    "sha256": "da4a1f40823b6da093aca2a201993dda6dcb467bdb80b6ef6b3a22e901aa0766",
+    "sha256": "b3208d04c47ee9d801d68e5664a0dcf02e0ef48b9d492775b786ec42dff440eb",
     "submitter": "Phantomdark30",
     "description": "",
     "patreonUrl": "",
     "youtubeUrl": "",
     "imageCount": 1,
-    "objectCount": 508,
+    "objectCount": 506,
     "score": 8.7,
     "utilities": [
       {
@@ -7520,7 +7520,18 @@
         "name": "Cyclotron Defence Cannon",
         "n": 2
       }
-    ]
+    ],
+    "updateHistory": [
+      {
+        "v": 2,
+        "note": "Changed windows",
+        "at": "2027-01-01T21:25:35.385Z"
+      }
+    ],
+    "version": 2,
+    "vFix": true,
+    "updatedAt": "2027-01-01T21:25:35.385Z",
+    "updateNote": "Changed windows"
   },
   {
     "id": "phantom-pod-ship-awmew",
