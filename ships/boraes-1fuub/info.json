@@ -5,7 +5,7 @@
   "description": "",
   "patreonUrl": "",
   "youtubeUrl": "",
-  "objectCount": 508,
+  "objectCount": 506,
   "score": 8.7,
   "utilities": [
     {
@@ -93,7 +93,22 @@
     }
   ],
   "imageCount": 1,
-  "sha256": "da4a1f40823b6da093aca2a201993dda6dcb467bdb80b6ef6b3a22e901aa0766",
+  "sha256": "b3208d04c47ee9d801d68e5664a0dcf02e0ef48b9d492775b786ec42dff440eb",
   "downloads": 0,
-  "approvedAt": "2026-10-11T03:11:43.510Z"
+  "approvedAt": "2026-10-11T03:11:43.510Z",
+  "turrets": [
+    {
+      "id": "B_TUR_C",
+      "name": "Phase Beam Array",
+      "n": 2
+    },
+    {
+      "id": "B_TUR_D",
+      "name": "Cyclotron Defence Cannon",
+      "n": 2
+    }
+  ],
+  "version": 2,
+  "updatedAt": "2027-01-01T21:25:35.385Z",
+  "updateNote": "Changed windows"
 }
